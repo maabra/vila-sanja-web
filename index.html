@@ -4,22 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="images/depo/logo.png">
+    <link rel="apple-touch-icon" href="images/depo/logo.png">
     <title>Apartments &amp; Rooms in Premantura, Istria | Vila Sanja</title>
     <link rel="canonical" href="https://vilasanja.com/">
-    <meta name="description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accomodations for all parties, just minutes from the sea and Cape Kamenjak.">
+    <meta name="description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accommodations for all parties, just minutes from the sea and Cape Kamenjak.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Vila Sanja">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Apartments &amp; Rooms in Premantura, Istria | Vila Sanja">
-    <meta property="og:description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accomodations for all parties, just minutes from the sea and Cape Kamenjak.">
+    <meta property="og:description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accommodations for all parties, just minutes from the sea and Cape Kamenjak.">
     <meta property="og:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
     <meta property="og:url" content="https://vilasanja.com/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Apartments &amp; Rooms in Premantura, Istria | Vila Sanja">
-    <meta name="twitter:description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accomodations for all parties, just minutes from the sea and Cape Kamenjak.">
+    <meta name="twitter:description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accommodations for all parties, just minutes from the sea and Cape Kamenjak.">
     <meta name="twitter:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
     <link rel="preload" as="image" href="images/optimized/depo/sunset.webp">
-    <link rel="stylesheet" href="styles.css?v=20261031-flush-review-edge">
+    <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=20261225-polish">
     <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vs-theme')||'light')}catch(e){}</script>
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:image:alt" content="Vila Sanja accommodation in Premantura, Istria">
@@ -42,7 +44,7 @@
       "name": "Vila Sanja",
       "url": "https://vilasanja.com/",
       "image": "https://vilasanja.com/images/index/Vila%20Sanja_banner.png",
-      "description": "Stay at Vila Sanja in Premantura, Istria. Comfortable accomodations for all parties, just minutes from the sea and Cape Kamenjak.",
+      "description": "Stay at Vila Sanja in Premantura, Istria. Comfortable accommodations for all parties, just minutes from the sea and Cape Kamenjak.",
       "telephone": "+385955445102",
       "email": "vila-sanja@hotmail.com",
       "address": {
@@ -64,7 +66,7 @@
       "@id": "https://vilasanja.com/#webpage",
       "url": "https://vilasanja.com/",
       "name": "Apartments & Rooms in Premantura, Istria | Vila Sanja",
-      "description": "Stay at Vila Sanja in Premantura, Istria. Comfortable accomodations for all parties, just minutes from the sea and Cape Kamenjak.",
+      "description": "Stay at Vila Sanja in Premantura, Istria. Comfortable accommodations for all parties, just minutes from the sea and Cape Kamenjak.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://vilasanja.com/#website"
@@ -91,7 +93,7 @@
     <nav>
         <ul>
             <li class="nav-booking"><a href="contact.html" data-i18n="primary.cta">Contact for availability</a></li>
-            <li><a href="index.html" class="active" data-i18n="nav.home">Home</a></li>
+            <li><a href="index.html" class="active" aria-current="page" data-i18n="nav.home">Home</a></li>
             <li class="dropdown">
                 <a href="accommodations.html" class="dropdown-toggle" data-i18n="nav.accom">Accommodations</a>
                 <ul class="dropdown-menu">
@@ -121,7 +123,7 @@
                 </ul>
             </li>
             <li>
-                <button class="dark-mode-toggle" id="dark-mode-btn" aria-label="Switch to dark mode"><i class="fa-solid fa-moon"></i><span class="dm-label">Dark mode</span></button>
+                <button type="button" class="dark-mode-toggle" id="dark-mode-btn" aria-label="Switch to dark mode"><i class="fa-solid fa-moon"></i><span class="dm-label">Dark mode</span></button>
             </li>
         </ul>
     </nav>
@@ -131,14 +133,13 @@
     <!-- HERO -->
     <section class="hero" id="hero">
         <div class="hero-content">
-            <h1>Vila Sanja</h1>
+            <h1><span>Vila Sanja</span><span class="hero-context" data-i18n="idx.hero.title">Apartments &amp; Rooms in Premantura, Istria</span></h1>
             <p data-i18n="idx.hero.desc">Comfortable apartments and room in Premantura, Istria. Air conditioning, private balconies, free WiFi and parking. Just minutes from the sea and Cape Kamenjak.</p>
             <a href="contact.html" class="cta-button" data-i18n="idx.hero.cta">Book your holiday</a>
         </div>
-        <div class="scroll-hint" onclick="document.getElementById('about-section').scrollIntoView({behavior:'smooth'})">
+        <button type="button" class="scroll-hint" data-scroll-target="about-section">
             <span data-i18n="idx.hero.scroll">Scroll down</span>
-            <i class="fa-solid fa-chevron-down"></i>
-        </div>
+        </button>
     </section>
 
     <!-- ABOUT SNIPPET -->
@@ -147,15 +148,15 @@
             <div class="about-text">
                 <div class="divider" aria-hidden="true"></div>
                 <h2 data-i18n="idx.about.title">Welcome to Vila Sanja</h2>
-                <p data-i18n="idx.about.p1">Vila Sanja is a family villa in Premantura, just 300 m from the village center and close to the sea. We offer a duplex apartment for 6, an apartment for 4, and a cozy room for 2 - all with private balconies, air conditioning, and free WiFi.</p>
+                <p data-i18n="idx.about.p1">Vila Sanja is a family villa in Premantura, just 300 m from the village center and close to the sea. We offer a duplex apartment for 6, an apartment for 4 and a cozy room for 2 - all with private balconies, air conditioning and free WiFi.</p>
                 <a href="about.html" class="cta-button sea u-34" data-i18n="idx.about.btn">Learn more about us</a>
             </div>
             <div class="about-img">
                 <div class="slideshow-wrap">
                     <img id="fronthouse-img" loading="lazy" src="images/optimized/index/fronthouse.webp" alt="Vila Sanja exterior" width="1024" height="768" decoding="async">
-                    <div class="slideshow-dots">
-                        <span class="sdot active"></span>
-                        <span class="sdot"></span>
+                    <div class="slideshow-dots" role="group" aria-label="Property photos">
+                        <button type="button" class="sdot active" aria-label="Show photo 1" aria-pressed="true"></button>
+                        <button type="button" class="sdot" aria-label="Show photo 2" aria-pressed="false"></button>
                     </div>
                 </div>
             </div>
@@ -173,7 +174,7 @@
     <!-- FEATURE CARDS -->
     <section class="section-alt">
         <div class="inner u-18">
-            <div class="section-title" data-i18n="idx.feat.title">The property and surroundings</div>
+            <h2 class="section-title" data-i18n="idx.feat.title">The property and surroundings</h2>
             <div class="feat-grid u-36">
                 <!-- Top row: Vila card spans full width -->
                 <div class="card u-37">
@@ -184,7 +185,7 @@
                         <img class="part-right" src="images/optimized/index/partright.webp" alt="" width="1024" height="768" decoding="async" loading="lazy">
                     </div>
                     <div class="card-body">
-                        <div class="card-title"><i class="fa-solid fa-mug-hot u-11"></i><span data-i18n="idx.card.home.title">A family-run property</span></div>
+                        <h3 class="card-title"><i class="fa-solid fa-mug-hot u-11"></i><span data-i18n="idx.card.home.title">A family-run property</span></h3>
                         <div class="card-desc" data-i18n="idx.card.home.desc">The property has a shaded courtyard and garden views. The hosts live on site.</div>
                         <a href="accommodations.html" class="cta-button sea u-38" data-i18n="idx.card.rooms.btn">View all</a>
                     </div>
@@ -193,7 +194,7 @@
                 <div class="card">
                     <img loading="lazy" src="images/optimized/depo/aerial rt kamenjak.webp" alt="Beaches near Vila Sanja" width="1920" height="960" decoding="async" srcset="images/optimized/depo/aerial%20rt%20kamenjak-480.webp 480w, images/optimized/depo/aerial%20rt%20kamenjak-800.webp 800w, images/optimized/depo/aerial%20rt%20kamenjak.webp 1920w" sizes="(max-width: 750px) calc(100vw - 40px), (max-width: 1200px) 50vw, 580px">
                     <div class="card-body">
-                        <div class="card-title"><i class="fa-solid fa-umbrella-beach u-11"></i><span data-i18n="idx.card.beach.title">Beaches Nearby</span></div>
+                        <h3 class="card-title"><i class="fa-solid fa-umbrella-beach u-11"></i><span data-i18n="idx.card.beach.title">Beaches Nearby</span></h3>
                         <div class="card-desc" data-i18n="idx.card.beach.desc">Just steps from the Adriatic Sea and the entrance to Cape Kamenjak Nature Park.</div>
                         <a href="premantura-beaches.html" class="cta-button sea u-38" data-i18n="idx.card.beach.btn">Explore beaches</a>
                     </div>
@@ -201,8 +202,8 @@
                 <div class="card">
                     <img loading="lazy" src="images/optimized/index/owners.webp" alt="Your hosts Sanja and Matej" width="500" height="375" decoding="async">
                     <div class="card-body">
-                        <div class="card-title"><i class="fa-solid fa-heart u-11"></i><span data-i18n="idx.card.host.title">Meet Your Hosts</span></div>
-                        <div class="card-desc" data-i18n="idx.card.host.desc">Sanja and Matej welcome you personally, speak German and English, and are always close by to help.</div>
+                        <h3 class="card-title"><i class="fa-solid fa-heart u-11"></i><span data-i18n="idx.card.host.title">Meet Your Hosts</span></h3>
+                        <div class="card-desc" data-i18n="idx.card.host.desc">Sanja and Matej welcome you personally, speak German and English and are always close by to help.</div>
                         <a href="about.html" class="cta-button sea u-38" data-i18n="idx.card.host.btn">About us</a>
                     </div>
                 </div>
@@ -212,7 +213,7 @@
 
     <!-- WHAT GUESTS SAY -->
     <section class="section u-18">
-        <div class="section-title" data-i18n="idx.rev.title">What Our Guests Say</div>
+        <h2 class="section-title" data-i18n="idx.rev.title">What Our Guests Say</h2>
         <div data-elfsight-widget hidden><noscript><p>Enable JavaScript and allow optional external content to view guest reviews.</p></noscript></div>
         <a href="reviews.html" class="cta-button sea u-39" data-i18n="idx.rev.btn">Read all reviews</a>
     </section>
@@ -224,22 +225,22 @@
                 <div class="info-card">
                     <i class="fa-solid fa-location-dot u-40"></i>
                     <h2 data-i18n="idx.info.loc.title">Location</h2>
-                    <a href="contact.html" data-i18n="idx.info.loc.link">View map &rarr;</a>
+                    <a href="contact.html" data-i18n="idx.info.loc.link">View map</a>
                 </div>
                 <div class="info-card">
                     <i class="fa-solid fa-clipboard-list u-40"></i>
                     <h2 data-i18n="idx.info.rules.title">House Rules</h2>
-                    <a href="rules.html" data-i18n="idx.info.rules.link">Read rules &rarr;</a>
+                    <a href="rules.html" data-i18n="idx.info.rules.link">Read rules</a>
                 </div>
                 <div class="info-card">
                     <i class="fa-solid fa-star u-40"></i>
                     <h2 data-i18n="idx.info.rev.title">Reviews</h2>
-                    <a href="reviews.html" data-i18n="idx.info.rev.link">View reviews &rarr;</a>
+                    <a href="reviews.html" data-i18n="idx.info.rev.link">View reviews</a>
                 </div>
                 <div class="info-card">
                     <i class="fa-solid fa-phone u-40"></i>
                     <h2 data-i18n="idx.info.ct.title">Contact Us</h2>
-                    <a href="contact.html" data-i18n="idx.info.ct.link">Get in touch &rarr;</a>
+                    <a href="contact.html" data-i18n="idx.info.ct.link">Get in touch</a>
                 </div>
             </div>
         </div>
@@ -260,6 +261,15 @@
             </div>
         </div>
     </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="accommodations.html" data-i18n="nav.accom">Accommodations</a>
+        <a href="premantura.html" data-i18n="nav.guide">Premantura Guide</a>
+        <a href="reviews.html" data-i18n="nav.reviews">Reviews</a>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="booking.html" data-i18n="nav.booknow">Book Now!</a>
+        <a href="rules.html" data-i18n="nav.rules">Rules</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+    </nav>
     <div class="footer-counter">
         <a href="https://info.flagcounter.com/fMiv" target="_blank" rel="noopener noreferrer" aria-label="Flag Counter visitor statistics">
             <img src="https://s01.flagcounter.com/count2/fMiv/bg_FFFFFF/txt_000000/border_FFFFFF/columns_4/maxflags_16/viewers_0/labels_0/pageviews_1/flags_0/percent_0/" alt="Flag Counter visitor statistics by country" loading="lazy" referrerpolicy="no-referrer">
@@ -272,10 +282,10 @@
     <div class="footer-copy">&copy; 2026 Matej Abramović. All rights reserved.</div>
 </footer>
 
-<script src="translations.js?v=20261031-grass-sway"></script>
+<script src="translations.js?v=20261225-polish"></script>
 <script>
 (function() {
-    var imgs = ['images/optimized/index/fronthouse.webp', 'images/index/fronthouse2.jpg'];
+    var imgs = ['images/optimized/index/fronthouse.webp', 'images/optimized/index/fronthouse2.webp'];
     imgs.forEach(function(src) { var photo = new Image(); photo.fetchPriority = "low"; photo.src = src; });
     var cur = 0;
     var el = document.getElementById('fronthouse-img');
@@ -286,7 +296,7 @@
     function goTo(i) {
         cur = ((i % imgs.length) + imgs.length) % imgs.length;
         el.src = imgs[cur];
-        dots.forEach(function(d, j) { d.classList.toggle('active', j === cur); });
+        dots.forEach(function(d, j) { d.classList.toggle('active', j === cur); d.setAttribute('aria-pressed', String(j === cur)); });
     }
     function startAuto() {
         if (autoTimer) clearInterval(autoTimer);
@@ -303,27 +313,9 @@
     dots.forEach(function(d, j) { d.addEventListener('click', function() { onManual(j); }); });
     startAuto();
 })();
-const menuToggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('nav');
-menuToggle.addEventListener('click', () => {
-    menuToggle.classList.toggle('active');
-    nav.classList.toggle('active');
-});
-document.addEventListener('click', (e) => {
-    if (!nav.contains(e.target) && !menuToggle.contains(e.target)) {
-        menuToggle.classList.remove('active');
-        nav.classList.remove('active');
-    }
-});
-document.querySelectorAll('nav a:not(.lang-option):not(.lang-toggle):not(.dropdown-toggle)').forEach(link => {
-    link.addEventListener('click', () => {
-        menuToggle.classList.remove('active');
-        nav.classList.remove('active');
-    });
-});
 </script>
-<button class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
-<script src="privacy-consent.js?v=20261031-defined-bubbles"></script>
-<script src="site.js?v=20261031-booking-footer"></script>
+<button type="button" class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="privacy-consent.js?v=20261225-polish"></script>
+<script src="site.js?v=20261225-polish"></script>
 </body>
 </html>

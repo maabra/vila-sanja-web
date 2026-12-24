@@ -1,0 +1,33 @@
+# Vila Sanja
+
+> Vila Sanja is a family-run accommodation in Premantura, Istria, Croatia, offering apartments and a double room near the Adriatic coast and Cape Kamenjak.
+
+The website provides information about the accommodation, local travel ideas, guest reviews, house rules and ways to contact the hosts or request availability. The site is available in English, Croatian and German.
+
+## Accommodation
+
+- [Accommodation overview](https://vilasanja.com/accommodations.html): Compare the duplex apartment for up to 6 guests, one-bedroom apartment for up to 4 and double room for 2.
+- [Duplex apartment](https://vilasanja.com/duplex-apartment.html): Details about the two-floor apartment for up to 6 guests.
+- [One-bedroom apartment](https://vilasanja.com/one-bedroom.html): Details about the apartment for up to 4 guests.
+- [Double room](https://vilasanja.com/room.html): Details about the double room for 2 guests.
+- [Booking information](https://vilasanja.com/booking.html): How to request availability and arrange a stay.
+
+## Explore Premantura
+
+- [Premantura travel guide](https://vilasanja.com/premantura.html): An overview of the village and nearby places to explore.
+- [Cape Kamenjak beaches](https://vilasanja.com/premantura-beaches.html): Beaches, coves and outdoor activities around the nature park.
+- [Local attractions](https://vilasanja.com/premantura-attractions.html): Attractions in Premantura and the surrounding area.
+- [Nearby towns](https://vilasanja.com/premantura-towns.html): Towns and coastal places to visit near Premantura.
+
+## About and planning
+
+- [About Vila Sanja](https://vilasanja.com/about.html): Meet the hosts and learn about the property.
+- [Guest reviews](https://vilasanja.com/reviews.html): Read guest feedback about stays at Vila Sanja.
+- [House rules](https://vilasanja.com/rules.html): Review the property's guest rules.
+- [Contact and location](https://vilasanja.com/contact.html): Contact the hosts and find the property.
+- [Privacy notice](https://vilasanja.com/privacy.html): Information about privacy and cookies.
+
+## Optional
+
+- [Home](https://vilasanja.com/): Main site overview.
+- [XML sitemap](https://vilasanja.com/sitemap.xml): All canonical site pages.

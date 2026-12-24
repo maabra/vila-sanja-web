@@ -87,7 +87,7 @@ class EdgeCases(unittest.TestCase):
         self.page.wait_for_timeout(350)
         self.assertGreaterEqual(self.page.locator('header').bounding_box()['y'], 0)
         self.page.keyboard.press('Escape')
-        self.assertNotIn('active', self.page.locator('nav').get_attribute('class') or '')
+        self.assertNotIn('active', self.page.locator('header nav').get_attribute('class') or '')
 
     def test_submenu_resets_on_close_and_resize(self):
         self.go(consent=False)
@@ -107,7 +107,7 @@ class EdgeCases(unittest.TestCase):
         self.page.locator('nav .dropdown-toggle').first.click()
         self.page.evaluate("window.dispatchEvent(new PageTransitionEvent('pageshow', {persisted:true}))")
         self.assertEqual(self.page.locator('.menu-toggle').get_attribute('aria-expanded'), 'false')
-        self.page.locator('nav').wait_for(state='hidden')
+        self.page.locator('header nav').wait_for(state='hidden')
 
     def test_clipboard_denial_is_handled(self):
         self.go('contact.html', consent=False)

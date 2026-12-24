@@ -1,0 +1,72 @@
+# BEGIN cPanel-generated php ini directives
+# Manual editing of this file may result in unexpected behavior.
+# To make changes to this file use the cPanel MultiPHP INI Editor.
+<IfModule php8_module>
+   php_value error_log "/home/vilasanjacom/logs/php.error.log"
+   php_flag log_errors On
+</IfModule>
+<IfModule lsapi_module>
+   php_value error_log "/home/vilasanjacom/logs/php.error.log"
+   php_flag log_errors On
+</IfModule>
+# END cPanel-generated php ini directives
+
+# BEGIN Vila Sanja site configuration
+Options -MultiViews
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+RewriteEngine On
+
+# Use HTTPS and the non-www hostname as the single canonical origin.
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\.vilasanja\.com$ [NC]
+RewriteRule ^ https://vilasanja.com%{REQUEST_URI} [R=301,L,NE]
+
+# Redirect the directory index to the canonical homepage.
+RewriteCond %{THE_REQUEST} \s/+[^?\s]*index\.html(?:[?\s]) [NC]
+RewriteRule ^(.*)index\.html$ /$1 [R=301,L]
+# END Vila Sanja site configuration
+
+<IfModule mod_deflate.c>
+    <IfModule mod_filter.c>
+        AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml image/svg+xml
+    </IfModule>
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+    ExpiresByType image/webp "access plus 30 days"
+    ExpiresByType image/jpeg "access plus 30 days"
+    ExpiresByType image/png "access plus 30 days"
+    ExpiresByType image/svg+xml "access plus 30 days"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/ttf "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(?:css|js)$">
+        Header unset Cache-Control
+        Header always unset Cache-Control
+        Header always set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    <FilesMatch "\.(?:woff2?|ttf|otf)$">
+        Header unset Cache-Control
+        Header always unset Cache-Control
+        Header always set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    <FilesMatch "\.(?:webp|jpe?g|png|svg)$">
+        Header unset Cache-Control
+        Header always unset Cache-Control
+        Header always set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    <FilesMatch "\.html$">
+        Header unset Cache-Control
+        Header always unset Cache-Control
+        Header always set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+</IfModule>

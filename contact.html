@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="images/depo/logo.png">
+    <link rel="apple-touch-icon" href="images/depo/logo.png">
     <title>Contact &amp; Location in Premantura | Vila Sanja</title>
     <link rel="canonical" href="https://vilasanja.com/contact.html">
     <meta name="description" content="Contact Vila Sanja to ask about availability and your stay in Premantura. Find our phone numbers, email and location at Selo Varos 70 D, Istria.">
@@ -11,14 +12,15 @@
     <meta property="og:site_name" content="Vila Sanja">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Contact &amp; Location in Premantura | Vila Sanja">
-    <meta property="og:description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accomodations for all parties, just minutes from the sea and Cape Kamenjak.">
+    <meta property="og:description" content="Contact Vila Sanja to ask about availability and your stay in Premantura. Find our phone numbers, email and location at Selo Varos 70 D, Istria.">
     <meta property="og:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
     <meta property="og:url" content="https://vilasanja.com/contact.html">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Contact &amp; Location in Premantura | Vila Sanja">
-    <meta name="twitter:description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accomodations for all parties, just minutes from the sea and Cape Kamenjak.">
+    <meta name="twitter:description" content="Contact Vila Sanja to ask about availability and your stay in Premantura. Find our phone numbers, email and location at Selo Varos 70 D, Istria.">
     <meta name="twitter:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
-    <link rel="stylesheet" href="styles.css?v=20261101-contact-map-height">
+    <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=20261225-polish">
     <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vs-theme')||'light')}catch(e){}</script>
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:image:alt" content="Vila Sanja accommodation in Premantura, Istria">
@@ -131,7 +133,7 @@
                 </ul>
             </li>
             <li><a href="rules.html" data-i18n="nav.rules">Rules</a></li>
-            <li><a href="contact.html" class="active" data-i18n="nav.contact">Contact Us</a></li>
+            <li><a href="contact.html" class="active" aria-current="page" data-i18n="nav.contact">Contact Us</a></li>
             <li class="dropdown">
                 <a href="#" class="dropdown-toggle lang-toggle" id="lang-current"><i class="fa-solid fa-globe u-2"></i>EN</a>
                 <ul class="dropdown-menu">
@@ -141,7 +143,7 @@
                 </ul>
             </li>
             <li>
-                <button class="dark-mode-toggle" id="dark-mode-btn" aria-label="Switch to dark mode"><i class="fa-solid fa-moon"></i><span class="dm-label">Dark mode</span></button>
+                <button type="button" class="dark-mode-toggle" id="dark-mode-btn" aria-label="Switch to dark mode"><i class="fa-solid fa-moon"></i><span class="dm-label">Dark mode</span></button>
             </li>
         </ul>
     </nav>
@@ -151,12 +153,12 @@
         <h1 data-i18n="ct.hero">Contact Us</h1>
     </section>
 <section class="section contact-directory">
- <div class="contact-people"><article class="contact-person"><h3>Sanja Volner</h3><a class="contact-number" href="tel:+385955445102">+385 95 544 5102</a><div class="contact-actions">
+ <div class="contact-people"><article class="contact-person"><h2>Sanja Volner</h2><a class="contact-number" href="tel:+385955445102">+385 95 544 5102</a><div class="contact-actions">
  <a href="tel:+385955445102"><i class="fa-solid fa-phone" aria-hidden="true"></i><span data-i18n="contact.call">Call</span></a>
  <a href="sms:+385955445102"><i class="fa-solid fa-comment" aria-hidden="true"></i><span data-i18n="contact.sms">SMS</span></a>
  <a href="https://wa.me/385955445102" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp</a>
  <a href="viber://chat?number=%2B385955445102"><i class="fa-brands fa-viber" aria-hidden="true"></i>Viber</a>
- </div></article><article class="contact-person"><h3>Matej Abramović</h3><a class="contact-number" href="tel:+385955152150">+385 95 515 2150</a><div class="contact-actions">
+ </div></article><article class="contact-person"><h2>Matej Abramović</h2><a class="contact-number" href="tel:+385955152150">+385 95 515 2150</a><div class="contact-actions">
  <a href="tel:+385955152150"><i class="fa-solid fa-phone" aria-hidden="true"></i><span data-i18n="contact.call">Call</span></a>
  <a href="sms:+385955152150"><i class="fa-solid fa-comment" aria-hidden="true"></i><span data-i18n="contact.sms">SMS</span></a>
  <a href="https://wa.me/385955152150" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp</a>
@@ -191,7 +193,7 @@
  <p id="enquiry-status" role="status" aria-live="polite"></p>
  <div id="enquiry-result" hidden><label for="enquiry-preview" data-i18n="contact.preview">Review your enquiry</label><textarea id="enquiry-preview" rows="10" readonly></textarea><div class="enquiry-result-actions"><a id="enquiry-email-link" class="cta-button" data-i18n="contact.open">Open in email app</a><button type="button" id="copy-enquiry" data-i18n="contact.copy">Copy enquiry</button></div></div>
  </form>
- <noscript><p><a href="mailto:vila-sanja@hotmail.com">vila-sanja@hotmail.com</a> ? <a href="tel:+385955445102">+385 95 544 5102</a></p></noscript>
+ <noscript><p><a href="mailto:vila-sanja@hotmail.com">vila-sanja@hotmail.com</a> &middot; <a href="tel:+385955445102">+385 95 544 5102</a></p></noscript>
 </section>
 </main>
 
@@ -209,6 +211,15 @@
             </div>
         </div>
     </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="accommodations.html" data-i18n="nav.accom">Accommodations</a>
+        <a href="premantura.html" data-i18n="nav.guide">Premantura Guide</a>
+        <a href="reviews.html" data-i18n="nav.reviews">Reviews</a>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="booking.html" data-i18n="nav.booknow">Book Now!</a>
+        <a href="rules.html" data-i18n="nav.rules">Rules</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+    </nav>
     <div class="footer-counter">
         <a href="https://info.flagcounter.com/fMiv" target="_blank" rel="noopener noreferrer" aria-label="Flag Counter visitor statistics">
             <img src="https://s01.flagcounter.com/count2/fMiv/bg_FFFFFF/txt_000000/border_FFFFFF/columns_4/maxflags_16/viewers_0/labels_0/pageviews_1/flags_0/percent_0/" alt="Flag Counter visitor statistics by country" loading="lazy" referrerpolicy="no-referrer">
@@ -221,30 +232,10 @@
     <div class="footer-copy">&copy; 2026 Matej Abramović. All rights reserved.</div>
 </footer>
 
-<script src="translations.js?v=20261031-contact-structure"></script>
-<script>
-const menuToggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('nav');
-menuToggle.addEventListener('click', () => {
-    menuToggle.classList.toggle('active');
-    nav.classList.toggle('active');
-});
-document.addEventListener('click', (e) => {
-    if (!nav.contains(e.target) && !menuToggle.contains(e.target)) {
-        menuToggle.classList.remove('active');
-        nav.classList.remove('active');
-    }
-});
-document.querySelectorAll('nav a:not(.lang-option):not(.lang-toggle):not(.dropdown-toggle)').forEach(link => {
-    link.addEventListener('click', () => {
-        menuToggle.classList.remove('active');
-        nav.classList.remove('active');
-    });
-});
-</script>
-<button class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
-<script src="privacy-consent.js?v=20261031-defined-bubbles"></script>
-<script src="site.js?v=20261031-booking-footer"></script>
-<script src="contact-enquiry.js?v=20261031-contact"></script>
+<script src="translations.js?v=20261225-polish"></script>
+<button type="button" class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="privacy-consent.js?v=20261225-polish"></script>
+<script src="site.js?v=20261225-polish"></script>
+<script src="contact-enquiry.js?v=20261225-polish"></script>
 </body>
 </html>

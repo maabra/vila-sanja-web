@@ -1,4 +1,4 @@
-﻿/* ── Vila Sanja - Language Translations (EN / HR / DE) ── */
+/* ── Vila Sanja - Language Translations (EN / HR / DE) ── */
 const LANG_DATA = {
 
   en: {
@@ -13,16 +13,17 @@ const LANG_DATA = {
     'nav.rules':       'Rules',
     'nav.contact':     'Contact Us',
     'nav.booknow':     'Book Now!',
+    'nav.guide':       'Premantura Guide',
 
     /* INDEX - hero */
-    'idx.hero.title':  "Vila Sanja — Premantura",
+    'idx.hero.title':  'Apartments & Rooms in Premantura, Istria',
     'idx.hero.desc':   'Comfortable apartments and room in Premantura, Istria. Air conditioning, private balconies, free WiFi and parking. Just minutes from the sea and Cape Kamenjak.',
     'idx.hero.cta':    'Book your holiday',
     'idx.hero.scroll': 'Scroll down',
 
     /* INDEX - about snippet */
     'idx.about.title': "Welcome to Vila Sanja",
-    'idx.about.p1':    'Vila Sanja is a family villa in Premantura, just 300 m from the village center and close to the sea. We offer a duplex apartment for 6, an apartment for 4, and a cozy room for 2 - all with private balconies, air conditioning, and free WiFi.',
+    'idx.about.p1':    'Vila Sanja is a family villa in Premantura, just 300 m from the village center and close to the sea. We offer a duplex apartment for 6, an apartment for 4 and a cozy room for 2 - all with private balconies, air conditioning and free WiFi.',
     'idx.about.p2':    "The property has a courtyard, garden and private parking.",
     'idx.about.btn':   'Learn more about us',
 
@@ -34,7 +35,7 @@ const LANG_DATA = {
     'idx.card.beach.title':'Beaches Nearby',
     'idx.card.beach.desc': 'Just steps from the Adriatic Sea and the entrance to Cape Kamenjak Nature Park.',
     'idx.card.rooms.title':'Rooms & Apartments',
-    'idx.card.rooms.desc': 'Comfortable, air-conditioned units for families, couples, and solo travellers.',
+    'idx.card.rooms.desc': 'Comfortable, air-conditioned units for families, couples and solo travellers.',
     'idx.card.rooms.btn':  'View all',
     'idx.card.rev.title':  "Guest reviews",
     'idx.card.rev.desc':   "Read guest reviews of the accommodation.",
@@ -44,7 +45,7 @@ const LANG_DATA = {
     'idx.card.beach.btn':  'Explore beaches',
 
     'idx.card.host.title': 'Meet Your Hosts',
-    'idx.card.host.desc':  'Sanja and Matej welcome you personally, speak German and English, and are always close by to help.',
+    'idx.card.host.desc':  'Sanja and Matej welcome you personally, speak German and English and are always close by to help.',
     'idx.card.host.btn':   'About us',
 
     'idx.card.home.title': "A family-run property",
@@ -64,16 +65,16 @@ const LANG_DATA = {
     /* INDEX - info cards */
     'idx.info.loc.title':  'Location',
     'idx.info.loc.addr':   'Selo Varoš 70 D, 52100 Premantura, Croatia',
-    'idx.info.loc.link':   'View map →',
+    'idx.info.loc.link':   'View map',
     'idx.info.rules.title':'House Rules',
     'idx.info.rules.desc': 'Simple guidelines for a pleasant stay for everyone.',
-    'idx.info.rules.link': 'Read rules →',
+    'idx.info.rules.link': 'Read rules',
     'idx.info.rev.title':  'Reviews',
     'idx.info.rev.desc':   "Guest feedback about the property and their stay.",
-    'idx.info.rev.link':   'View reviews →',
+    'idx.info.rev.link':   'View reviews',
     'idx.info.ct.title':   'Contact Us',
     'idx.info.ct.desc':    "Contact details and location.",
-    'idx.info.ct.link':    'Get in touch →',
+    'idx.info.ct.link':    'Get in touch',
 
     /* INDEX - host */
     'idx.host.title':  'Meet your hosts',
@@ -164,7 +165,7 @@ const LANG_DATA = {
     /* DUPLEX page */
     'dpl.hero':   'Duplex Apartment',
     'dpl.h2':     'Spacious Two-Floor Apartment',
-    'dpl.desc': 'With a private entrance, this air-conditioned 73 m² duplex apartment features 2 separate bedrooms, a living room, and 2 bathrooms with shower and hairdryer. The fully equipped kitchen has a stovetop, oven, refrigerator, kettle, coffee/tea maker and kitchenware. A terrace with sea views, flat-screen TV with cable and satellite channels, and free WiFi complete the space. The unit sleeps up to 6.',
+    'dpl.desc': 'With a private entrance, this air-conditioned 73 m² duplex apartment features 2 separate bedrooms, a living room and 2 bathrooms with shower and hairdryer. The fully equipped kitchen has a stovetop, oven, refrigerator, kettle, coffee/tea maker and kitchenware. A terrace with sea views, flat-screen TV with cable and satellite channels and free WiFi complete the space. The unit sleeps up to 6.',
     'dpl.gal':    'Gallery',
     'dpl.btn':    'Book this apartment',
     'dpl.l1': 'Up to 4 + 2 people',       'dpl.l2': 'Two floors, spacious layout',
@@ -175,7 +176,7 @@ const LANG_DATA = {
 
     /* DUPLEX - Detailed section */
     'dpl.dtl.h2':      'Apartment Details',
-    'dpl.dtl.desc':    'With a private entrance, this air-conditioned 73 m² duplex apartment features 2 separate bedrooms, a living room, and 2 bathrooms with shower and hairdryer. The fully equipped kitchen has a stovetop, oven, refrigerator, kettle, coffee/tea maker and kitchenware. A terrace with sea views, flat-screen TV with cable and satellite channels, and free WiFi complete the space. The unit sleeps up to 6.',
+    'dpl.dtl.desc':    'With a private entrance, this air-conditioned 73 m² duplex apartment features 2 separate bedrooms, a living room and 2 bathrooms with shower and hairdryer. The fully equipped kitchen has a stovetop, oven, refrigerator, kettle, coffee/tea maker and kitchenware. A terrace with sea views, flat-screen TV with cable and satellite channels and free WiFi complete the space. The unit sleeps up to 6.',
     'dpl.dtl.sleep':   'Sleeping Arrangements',
     'dpl.dtl.room1':   'Bedroom 1',        'dpl.dtl.bed1': '1 large double bed',
     'dpl.dtl.room2':   'Bedroom 2',        'dpl.dtl.bed2': '2 single beds',
@@ -205,7 +206,7 @@ const LANG_DATA = {
     /* ONE-BEDROOM page */
     'apt.hero':   'One-Bedroom Apartment',
     'apt.h2':     "Apartment for up to 4 guests",
-    'apt.desc': 'With a private entrance, this air-conditioned 35 m² apartment features a separate bedroom, living room and bathroom with shower and hairdryer. The fully equipped kitchen includes a stovetop, oven, refrigerator, kettle and kitchenware. A terrace with sea and garden views, flat-screen TV with cable and satellite channels, and free WiFi complete the space.',
+    'apt.desc': 'With a private entrance, this air-conditioned 35 m² apartment features a separate bedroom, living room and bathroom with shower and hairdryer. The fully equipped kitchen includes a stovetop, oven, refrigerator, kettle and kitchenware. A terrace with sea and garden views, flat-screen TV with cable and satellite channels and free WiFi complete the space.',
     'apt.gal':    'Gallery',
     'apt.btn':    'Book this apartment',
     'apt.l1': 'Up to 2 + 2 people',         'apt.l2': 'Full kitchen with dining area',
@@ -216,7 +217,7 @@ const LANG_DATA = {
 
     /* ONE-BEDROOM - Detailed section */
     'apt.dtl.h2':      'Apartment Details',
-    'apt.dtl.desc':    'With a private entrance, this air-conditioned 35 m² apartment features a separate bedroom, living room and bathroom with shower and hairdryer. The fully equipped kitchen includes a stovetop, oven, refrigerator, kettle and kitchenware. A terrace with sea and garden views, flat-screen TV with cable and satellite channels, and free WiFi complete the space.',
+    'apt.dtl.desc':    'With a private entrance, this air-conditioned 35 m² apartment features a separate bedroom, living room and bathroom with shower and hairdryer. The fully equipped kitchen includes a stovetop, oven, refrigerator, kettle and kitchenware. A terrace with sea and garden views, flat-screen TV with cable and satellite channels and free WiFi complete the space.',
     'apt.dtl.sleep':   'Sleeping Arrangements',
     'apt.dtl.room1':   'Bedroom',         'apt.dtl.bed1': '1 large double bed',
     'apt.dtl.room2':   'Living Room',     'apt.dtl.bed2': '1 sofa bed',
@@ -243,7 +244,7 @@ const LANG_DATA = {
     /* ROOM page */
     'rm.hero':   'Double Room with Balcony',
     'rm.h2':     "Room for 2 guests",
-    'rm.desc': 'This air-conditioned double room of 15 m² features a private bathroom with shower and hairdryer, and a terrace with garden views. The room has a flat-screen TV with cable channels, a private entrance, a refrigerator, kettle, kitchenware and free WiFi.',
+    'rm.desc': 'This air-conditioned double room of 15 m² features a private bathroom with shower and hairdryer and a terrace with garden views. The room has a flat-screen TV with cable channels, a private entrance, a refrigerator, kettle, kitchenware and free WiFi.',
     'rm.gal':    'Gallery',
     'rm.btn':    'Book this room',
     'rm.l1': '15 m², 2-person room',         'rm.l2': 'Private balcony',
@@ -254,7 +255,7 @@ const LANG_DATA = {
 
     /* ROOM - Detailed section */
     'rm.dtl.h2':      'Room Details',
-    'rm.dtl.desc':    'This air-conditioned double room of 15 m² features a private bathroom with shower and hairdryer, and a terrace with garden views. The room has a flat-screen TV with cable channels, a private entrance, a refrigerator, kettle, kitchenware and free WiFi.',
+    'rm.dtl.desc':    'This air-conditioned double room of 15 m² features a private bathroom with shower and hairdryer and a terrace with garden views. The room has a flat-screen TV with cable channels, a private entrance, a refrigerator, kettle, kitchenware and free WiFi.',
     'rm.dtl.sleep':   'Sleeping Arrangement',
     'rm.dtl.room1':   'Double Room',       'rm.dtl.bed1': '1 large double bed',
     'rm.dtl.bath.h':  'Bathroom',
@@ -340,7 +341,7 @@ const LANG_DATA = {
     'rl.faq.q3':      'How far is the nearest beach?',
     'rl.faq.a3':      'The nearest beach is approximately 600-900 meters from Vila Sanja. Cape Kamenjak Nature Park entrance is also nearby.',
     'rl.faq.q4':      'What are the prices at Vila Sanja?',
-    'rl.faq.a4':      'Prices vary depending on your stay dates, accommodation type, and group size. Check current availability and prices on Booking.com.',
+    'rl.faq.a4':      'Prices vary depending on your stay dates, accommodation type and group size. Check current availability and prices on Booking.com.',
     'rl.faq.q5':      'Is parking available?',
     'rl.faq.a5':      'Yes, free private parking is available on site in the villa\'s courtyard.',
 
@@ -356,13 +357,13 @@ const LANG_DATA = {
     'prem.intro.p2':           "Information about beaches, attractions and nearby towns:",
     'prem.card.beach.title':   'Beaches at Cape Kamenjak',
     'prem.card.beach.desc':    "Coves, rocky beaches, water sports and beach bars at Cape Kamenjak.",
-    'prem.card.beach.btn':     'Explore beaches →',
+    'prem.card.beach.btn':     'Explore beaches',
     'prem.card.attr.title':    'Local Attractions',
     'prem.card.attr.desc':     'Ancient ruins, medieval fortresses, dinosaur trails, aqua parks and more, Premantura and the Pula riviera are packed with things to see and do.',
-    'prem.card.attr.btn':      'See attractions →',
+    'prem.card.attr.btn':      'See attractions',
     'prem.card.towns.title':   'Nearby Towns',
     'prem.card.towns.desc':    "Information about Pula, Rovinj, Motovun and other Istrian towns.",
-    'prem.card.towns.btn':     'Discover towns →',
+    'prem.card.towns.btn':     'Discover towns',
     'prem.stat1':              'Hidden coves',
     'prem.stat2':              'Cape Kamenjak length',
     'prem.stat3':              'From Pula airport',
@@ -371,6 +372,7 @@ const LANG_DATA = {
     'prem.about.p1':           "Premantura is a coastal village at the southern tip of Istria, next to Cape Kamenjak. The village has shops, restaurants and cafés.",
     'prem.about.p2':           "Cape Kamenjak can be reached by car, bicycle or on foot from the village.",
     'prem.about.p3':           "Vila Sanja is 300 m from the village centre.",
+    'prem.about.stay':         'Explore accommodation options at Vila Sanja.',
     'prem.chk1':               'Supermarket, bakery & pharmacy in village',
     'prem.chk2':               'Restaurants and cafés along the seafront',
     'prem.chk3':               'Pula city centre ~20 min by car',
@@ -390,12 +392,12 @@ const LANG_DATA = {
     'bch.badge.bars':  '8+ beach bars',
     'bch.badge.park':  'Protected nature park',
     'bch.entry.h3':  'Entry & Parking',
-    'bch.entry.p':   'Pedestrians and cyclists enter for free. Vehicles require a paid day-ticket, collect it at the entrance barrier (check the current season\'s prices at kamenjak.hr). The road inside the park starts as asphalt then turns to unpaved macadam; the speed limit is 20 km/h. Parking areas are signed near every beach, and there is a large car park at the Safari Bar.',
+    'bch.entry.p':   'Pedestrians and cyclists enter for free. Vehicles require a paid day-ticket, collect it at the entrance barrier (check the current season\'s prices at kamenjak.hr). The road inside the park starts as asphalt then turns to unpaved macadam; the speed limit is 20 km/h. Parking areas are signed near every beach and there is a large car park at the Safari Bar.',
     'bch.entry.l1':  'Pick up a map at the entrance, it shows every cove, bar and facility',
     'bch.entry.l2':  'Internet signal inside the park is unreliable, download an offline map beforehand',
     'bch.entry.l3':  'The gate opens early in the morning; arriving before 10 AM on peak summer days means far less crowds',
     'bch.what.h2':   'What Kind of Beaches to Expect',
-    'bch.rocky.fig': 'A typical rocky karst cove at Kamenjak, clear water, white pebbles, and total seclusion.',
+    'bch.rocky.fig': 'A typical rocky karst cove at Kamenjak, clear water, white pebbles and total seclusion.',
     'bch.rocky.h3':  'Rocky & Pebble Coves',
     'bch.rocky.p1':  'Most of Kamenjak\'s beaches are rocky with small white pebble sections, typical Istrian karst coastline. The water is exceptionally clear and deep close to shore, with visibility of several metres on calm days.',
     'bch.rocky.tip': 'Water shoes are strongly recommended for comfortable entry and exit on rocky coves.',
@@ -430,7 +432,7 @@ const LANG_DATA = {
     'bch.dino.tip':  'The path is uneven and not suitable for strollers. Wear proper shoes, flip-flops won\'t do.',
     'bch.act.h2':    'Activities on the Cape',
     'bch.act.swim.h4':   'Swimming & Snorkelling',
-    'bch.act.swim.p':    'The water around Kamenjak is among the clearest in the Adriatic. Visibility of several metres is normal. Bring a snorkel mask, the rocky seabed is home to sea urchins, fish, and occasional octopus.',
+    'bch.act.swim.p':    'The water around Kamenjak is among the clearest in the Adriatic. Visibility of several metres is normal. Bring a snorkel mask, the rocky seabed is home to sea urchins, fish and occasional octopus.',
     'bch.act.kayak.h4':  'Kayak & SUP Rentals',
     'bch.act.kayak.p':   "Kayaks and stand-up paddleboards can be rented on the cape. Some coves are accessible from the sea.",
     'bch.act.kayak.fig': "Kayaking along the coast of Cape Kamenjak.",
@@ -451,9 +453,9 @@ const LANG_DATA = {
     'bch.tips.h2':   'Practical Tips for Your Visit',
     'bch.tips.banner':    'Stock up in Premantura before you enter. There is a supermarket and bakery in the village. Food and drinks inside the park are available at the bars, but choice is limited and prices are higher, especially at peak times.',
     'bch.tips.sun.h4':    'Sun Protection',
-    'bch.tips.sun.p':     'Most coves have little or no shade. Bring high-factor sun cream, a hat, and a beach umbrella. Avoid the beach between 12:00 and 15:00 in July and August.',
+    'bch.tips.sun.p':     'Most coves have little or no shade. Bring high-factor sun cream, a hat and a beach umbrella. Avoid the beach between 12:00 and 15:00 in July and August.',
     'bch.tips.shoes.h4':  'Footwear',
-    'bch.tips.shoes.p':   'Water shoes for rocky beach entry, and proper walking shoes if you plan to do the Dinosaur Trail or explore the interior paths. Flip-flops are fine for the bars.',
+    'bch.tips.shoes.p':   'Water shoes for rocky beach entry and proper walking shoes if you plan to do the Dinosaur Trail or explore the interior paths. Flip-flops are fine for the bars.',
     'bch.tips.mobile.h4': 'Connectivity & Maps',
     'bch.tips.mobile.p':  'Mobile signal is weak or non-existent in many parts of the cape. Download an offline map before you arrive and grab a paper map at the entrance barrier.',
     'bch.tips.time.h4':   'Best Times to Visit',
@@ -467,7 +469,7 @@ const LANG_DATA = {
     'bch.tips.getting.h4':'Getting There from Vila Sanja',
     'bch.tips.getting.p': 'The entrance to Cape Kamenjak is approximately 5 minutes by car from Vila Sanja. Follow signs for "Cape Kamenjak" from the village. Cycling is possible but requires fitness, the route inside the park has rough terrain.',
     'bch.cta.p':     "For accommodation near Cape Kamenjak, see the booking options.",
-    'bch.cta.book':  'Book your stay →',
+    'bch.cta.book':  'Book your stay',
     'bch.back':      'Back to Premantura',
     'bch.cta.btn':   'Contact us to plan your visit',
 
@@ -488,40 +490,40 @@ const LANG_DATA = {
     'atr.walls.p':       'The Roman and medieval city walls and gates of Pula, encircling the old town. Several towers and gate passages survive and can be walked along.',
     'atr.cat.nature':    'Nature & Outdoors',
     'atr.np.badge':      'Nacionalni park',
-    'atr.brijuni.p':     'The Brijuni Islands National Park, an archipelago of 14 islands with Roman ruins, a safari park with exotic animals, pristine beaches, and Tito\'s famous summer residence. Reached by ferry from Fažana.',
+    'atr.brijuni.p':     'The Brijuni Islands National Park, an archipelago of 14 islands with Roman ruins, a safari park with exotic animals, pristine beaches and Tito\'s famous summer residence. Reached by ferry from Fažana.',
     'atr.vizula.p':      'A scenic peninsula near Medulin with an archaeological park revealing remains of a Roman villa rustica and early Christian basilica, surrounded by walking paths and sea views.',
     'atr.zlatni.p':      'Golden Cape Forest Park in Rovinj, a beloved coastal forest park with walking and cycling paths through pine and cypress trees, ending at beautiful rocky coves on the Adriatic.',
     'atr.palud.p':       "Palud is an ornithological reserve near Rovinj with wetland habitats and birdwatching opportunities.",
-    'atr.sestrice.p':    'The Two Sisters islands, a pair of small uninhabited islands off the coast near Premantura. A popular destination for boat trips, snorkelling, and peaceful swimming in clear waters.',
+    'atr.sestrice.p':    'The Two Sisters islands, a pair of small uninhabited islands off the coast near Premantura. A popular destination for boat trips, snorkelling and peaceful swimming in clear waters.',
     'atr.cat.hidden':    "Other places",
     'atr.fantazija.p':   "Fantazija Quarry is a geological site near Rovinj with visible limestone layers.",
-    'atr.dvigrad.p':     'A remarkably preserved medieval ghost town in central Istria, abandoned in the 17th century. Its towers, walls, and church ruins rise from the forest, one of the most atmospheric sites in Istria.',
+    'atr.dvigrad.p':     'A remarkably preserved medieval ghost town in central Istria, abandoned in the 17th century. Its towers, walls and church ruins rise from the forest, one of the most atmospheric sites in Istria.',
     'atr.standrija.p':   'A romantic ruined castle on St. Andrew\'s Island, accessible only by boat. The overgrown fortress offers a mystical atmosphere and beautiful views of the surrounding sea and coastline.',
     'atr.cat.events':    'Events & Culture',
     'atr.filmfest.p':    "The Pula Film Festival takes place in the Pula Arena.",
-    'atr.pulanight.p':   'Pula Night, a popular summer evening event when the old town streets fill with music, performers, food stalls, and culture. A vibrant celebration of the city\'s heritage.',
+    'atr.pulanight.p':   'Pula Night, a popular summer evening event when the old town streets fill with music, performers, food stalls and culture. A vibrant celebration of the city\'s heritage.',
     'atr.gourmet.p':     "Markets and restaurant events featuring Istrian food, wine and olive oil.",
     'atr.handmade.p':    "A fair featuring local jewellery, ceramics, textiles, food and crafts.",
-    'atr.back':          '← Back to Premantura',
+    'atr.back':          'Back to Premantura',
     'atr.bch.btn':       'Explore the Beaches',
 
     /* TOWNS page */
     'twn.hero':          'Nearby Towns',
     'twn.intro':         "Towns and villages near Premantura, with distances measured from Vila Sanja.",
-    'twn.medulin.desc':  'The nearest resort town with a long sandy beach, a bustling promenade, restaurants, and a supermarket. Great for an evening walk or a bigger grocery run.',
+    'twn.medulin.desc':  'The nearest resort town with a long sandy beach, a bustling promenade, restaurants and a supermarket. Great for an evening walk or a bigger grocery run.',
     'twn.banjole.desc':  "A coastal village with a small harbour and restaurants.",
     'twn.liznjan.desc':  'A small village with a local feel, surrounded by olive groves and vineyards. Close to several pebble coves and the Ližnjan-Medulin bay coastline.',
-    'twn.pula.desc':     'The main city of Istria, home to one of the world\'s best-preserved Roman amphitheatres. Also worth seeing: the Forum, Temple of Augustus, Triumphal Arch, and the old town. International airport nearby.',
+    'twn.pula.desc':     'The main city of Istria, home to one of the world\'s best-preserved Roman amphitheatres. Also worth seeing: the Forum, Temple of Augustus, Triumphal Arch and the old town. International airport nearby.',
     'twn.stinjan.desc':  'A coastal suburb northwest of Pula with a popular beach and camping area. Easy access to Pula\'s amenities while staying on the waterfront.',
     'twn.muntic.desc':   'A small inland Istrian village surrounded by farmland and typical Istrian countryside. A glimpse into the slower, rural side of the peninsula.',
-    'twn.valbandon.desc':'A seaside settlement near Fažana with a calm bay, campsites, and easy access to the Brijuni Islands ferry. Popular with families and sailors.',
-    'twn.fazana.desc':   'A charming fishing town and the main departure point for the Brijuni Islands National Park. Lovely harbour promenade, fresh seafood restaurants, and a lively local market.',
-    'twn.brijuni.desc':  'A national park archipelago of 14 islands just off Fažana, famous for its safari park, Roman ruins, and as the former summer residence of Yugoslav leader Tito. Reached by ferry from Fažana.',
+    'twn.valbandon.desc':'A seaside settlement near Fažana with a calm bay, campsites and easy access to the Brijuni Islands ferry. Popular with families and sailors.',
+    'twn.fazana.desc':   'A charming fishing town and the main departure point for the Brijuni Islands National Park. Lovely harbour promenade, fresh seafood restaurants and a lively local market.',
+    'twn.brijuni.desc':  'A national park archipelago of 14 islands just off Fažana, famous for its safari park, Roman ruins and as the former summer residence of Yugoslav leader Tito. Reached by ferry from Fažana.',
     'twn.vodnjan.desc':  'Known for its remarkably preserved mummified saints kept in the Church of St. Blaise, one of Istria\'s most unusual attractions. The old town features Venetian-style architecture and truffle shops.',
     'twn.peroj.desc':    'A tranquil village with an interesting history, settled by Montenegrin families in the 17th century, it retains its own Orthodox church. Close to the Peroj beach and the Brijuni views.',
     'twn.soon.h2':    'More content coming soon',
     'twn.soon.p':     "The guide covers Pula, Rovinj, Poreč, Motovun and other Istrian towns.",
-    'twn.back':       '← Back to Premantura',
+    'twn.back':       'Back to Premantura',
     'twn.bch.btn':    'Explore the Beaches',
 
     /* SHARED - Map links */
@@ -564,8 +566,9 @@ const LANG_DATA = {
     'nav.rules':       'Pravila',
     'nav.contact':     'Kontakt',
     'nav.booknow':     'Rezerviraj!',
+    'nav.guide':       'Vodič kroz Premanturu',
 
-    'idx.hero.title':  "Vila Sanja — Premantura",
+    'idx.hero.title':  'Apartmani i sobe u Premanturi, Istri',
     'idx.hero.desc':   'Udobni apartmani i soba u Premanturi, Istra. Klima uređaji, privatni balkoni, besplatni WiFi i parking, predivna i mirna lokacija. Ugodni i opremljeni smještaji. Samo nekoliko minuta od mora i rta Kamenjak.',
     'idx.hero.cta':    'Rezervirajte odmor',
     'idx.hero.scroll': 'Skrolajte dolje',
@@ -609,16 +612,16 @@ const LANG_DATA = {
 
     'idx.info.loc.title':   'Lokacija',
     'idx.info.loc.addr':    'Selo Varoš 70 D, 52100 Premantura, Hrvatska',
-    'idx.info.loc.link':    'Pogledaj kartu →',
+    'idx.info.loc.link':    'Pogledaj kartu',
     'idx.info.rules.title': 'Pravila boravka',
     'idx.info.rules.desc':  'Jednostavne smjernice za ugodan boravak svih.',
-    'idx.info.rules.link':  'Pročitaj pravila →',
+    'idx.info.rules.link':  'Pročitaj pravila',
     'idx.info.rev.title':   'Recenzije',
     'idx.info.rev.desc':    "Iskustva gostiju o objektu i boravku.",
-    'idx.info.rev.link':    'Pogledaj recenzije →',
+    'idx.info.rev.link':    'Pogledaj recenzije',
     'idx.info.ct.title':    'Kontakt',
     'idx.info.ct.desc':     "Kontaktni podaci i lokacija.",
-    'idx.info.ct.link':     'Kontaktirajte nas →',
+    'idx.info.ct.link':     'Kontaktirajte nas',
 
     'idx.host.title':  'Upoznajte vaše domaćine',
     'idx.host.p1':     "Sanja i Matej vode objekt. Gostima su dostupni dvorište, vrt i parkiralište.",
@@ -892,13 +895,13 @@ const LANG_DATA = {
     'prem.intro.p2':           "Informacije o plažama, znamenitostima i obližnjim gradovima:",
     'prem.card.beach.title':   'Plaže na rtu Kamenjak',
     'prem.card.beach.desc':    "Uvale, stjenovite plaže, vodeni sportovi i barovi na rtu Kamenjak.",
-    'prem.card.beach.btn':     'Istraži plaže →',
+    'prem.card.beach.btn':     'Istraži plaže',
     'prem.card.attr.title':    'Lokalne atrakcije',
     'prem.card.attr.desc':     'Antički ostatci, srednjovjekovne utvrde, staze dinosaura, aqua parkovi i još mnogo toga, Premantura i rivijera Pule nude bezbroj zanimljivosti.',
-    'prem.card.attr.btn':      'Pogledaj atrakcije →',
+    'prem.card.attr.btn':      'Pogledaj atrakcije',
     'prem.card.towns.title':   'Obližnji gradovi',
     'prem.card.towns.desc':    "Informacije o Puli, Rovinju, Motovunu i drugim istarskim gradovima.",
-    'prem.card.towns.btn':     'Otkrij gradove →',
+    'prem.card.towns.btn':     'Otkrij gradove',
     'prem.stat1':              'Skrivenih uvala',
     'prem.stat2':              'Duljina rta Kamenjak',
     'prem.stat3':              'Od pulske zračne luke',
@@ -907,6 +910,7 @@ const LANG_DATA = {
     'prem.about.p1':           "Premantura je obalno naselje na južnom vrhu Istre, uz rt Kamenjak. U mjestu su trgovine, restorani i kafići.",
     'prem.about.p2':           "Do rta Kamenjak iz mjesta se može doći automobilom, biciklom ili pješice.",
     'prem.about.p3':           "Vila Sanja udaljena je 300 m od centra mjesta.",
+    'prem.about.stay':         'Pogledajte ponudu smještaja u Vili Sanja.',
     'prem.chk1':               'Supermarket, pekara i ljekarna u selu',
     'prem.chk2':               'Restorani i kafići uz obalu mora',
     'prem.chk3':               'Centar Pule ~20 min automobilom',
@@ -1003,7 +1007,7 @@ const LANG_DATA = {
     'bch.tips.getting.h4':'Kako doći iz Vile Sanja',
     'bch.tips.getting.p': 'Ulaz na rt Kamenjak udaljen je otprilike 5 minuta vožnje od Vile Sanja. Slijedite znakove za "Rt Kamenjak" iz sela. Moguće je doći i biciklom, ali potrebna je dobra kondicija, ruta unutar parka ima neravni teren.',
     'bch.cta.p':     "Za smještaj blizu rta Kamenjak pogledajte mogućnosti rezervacije.",
-    'bch.cta.book':  'Rezervirajte boravak →',
+    'bch.cta.book':  'Rezervirajte boravak',
     'bch.back':      'Natrag na početnu',
     'bch.cta.btn':   'Kontaktirajte nas za planiranje posjeta',
 
@@ -1038,7 +1042,7 @@ const LANG_DATA = {
     'atr.pulanight.p':   'Pulska noć, popularno ljetno večernje događanje kada se ulice starog grada pune glazbom, nastupima, štandovima s hranom i kulturom. Živahna proslava baštine grada.',
     'atr.gourmet.p':     "Sajmovi i događanja u restoranima s istarskom hranom, vinom i maslinovim uljem.",
     'atr.handmade.p':    "Sajam lokalnog nakita, keramike, tekstila, hrane i rukotvorina.",
-    'atr.back':          '← Natrag na početnu',
+    'atr.back':          'Natrag na Premanturu',
     'atr.bch.btn':       'Istraži rt Kamenjak',
 
     /* TOWNS page */
@@ -1057,7 +1061,7 @@ const LANG_DATA = {
     'twn.peroj.desc':    'Mirno selo zanimljive povijesti, u 17. stoljeću naselile su ga crnogorske obitelji, a zadržalo je vlastitu pravoslavnu crkvu. U blizini plaže Peroj i pogleda na Brijune.',
     'twn.soon.h2':    'Više sadržaja uskoro',
     'twn.soon.p':     "Vodič obuhvaća Pulu, Rovinj, Poreč, Motovun i druge istarske gradove.",
-    'twn.back':       '← Natrag na početnu',
+    'twn.back':       'Natrag na Premanturu',
     'twn.bch.btn':    'Istraži rt Kamenjak',
 
     /* SHARED - Map links */
@@ -1100,8 +1104,9 @@ const LANG_DATA = {
     'nav.rules':       'Hausregeln',
     'nav.contact':     'Kontakt',
     'nav.booknow':     'Buchen!',
+    'nav.guide':       'Premantura-Reiseführer',
 
-    'idx.hero.title':  "Vila Sanja — Premantura",
+    'idx.hero.title':  'Apartments und Zimmer in Premantura, Istrien',
     'idx.hero.desc':   'Komfortable Apartments und Zimmer in Premantura, Istrien. Klimaanlage, private Balkone, kostenfreies WLAN und Parkplatz. Nur wenige Minuten vom Meer und Kap Kamenjak.',
     'idx.hero.cta':    'Urlaub buchen',
     'idx.hero.scroll': 'Nach unten',
@@ -1145,16 +1150,16 @@ const LANG_DATA = {
 
     'idx.info.loc.title':   'Standort',
     'idx.info.loc.addr':    'Selo Varoš 70 D, 52100 Premantura, Kroatien',
-    'idx.info.loc.link':    'Karte anzeigen →',
+    'idx.info.loc.link':    'Karte anzeigen',
     'idx.info.rules.title': 'Hausregeln',
     'idx.info.rules.desc':  'Einfache Richtlinien für einen angenehmen Aufenthalt.',
-    'idx.info.rules.link':  'Regeln lesen →',
+    'idx.info.rules.link':  'Regeln lesen',
     'idx.info.rev.title':   'Bewertungen',
     'idx.info.rev.desc':    "Rückmeldungen zur Unterkunft und zum Aufenthalt.",
-    'idx.info.rev.link':    'Bewertungen anzeigen →',
+    'idx.info.rev.link':    'Bewertungen anzeigen',
     'idx.info.ct.title':    'Kontakt',
     'idx.info.ct.desc':     "Kontaktdaten und Standort.",
-    'idx.info.ct.link':     'Kontakt aufnehmen →',
+    'idx.info.ct.link':     'Kontakt aufnehmen',
 
     'idx.host.title':  'Lernen Sie Ihre Gastgeber kennen',
     'idx.host.p1':     "Sanja und Matej betreuen das Haus. Gäste haben Zugang zum Innenhof, Garten und Parkplatz.",
@@ -1428,13 +1433,13 @@ const LANG_DATA = {
     'prem.intro.p2':           "Informationen zu Stränden, Sehenswürdigkeiten und nahe gelegenen Orten:",
     'prem.card.beach.title':   'Strände am Kap Kamenjak',
     'prem.card.beach.desc':    "Buchten, Felsstrände, Wassersport und Strandbars am Kap Kamenjak.",
-    'prem.card.beach.btn':     'Strände entdecken →',
+    'prem.card.beach.btn':     'Strände entdecken',
     'prem.card.attr.title':    'Lokale Sehenswürdigkeiten',
     'prem.card.attr.desc':     'Antike Ruinen, mittelalterliche Festungen, Dinosaurier-Pfade, Aquaparks und mehr, Premantura und die Pula-Riviera bieten jede Menge zu sehen und zu erleben.',
-    'prem.card.attr.btn':      'Sehenswürdigkeiten ansehen →',
+    'prem.card.attr.btn':      'Sehenswürdigkeiten ansehen',
     'prem.card.towns.title':   'Nahe Städte',
     'prem.card.towns.desc':    "Informationen zu Pula, Rovinj, Motovun und weiteren Orten in Istrien.",
-    'prem.card.towns.btn':     'Städte entdecken →',
+    'prem.card.towns.btn':     'Städte entdecken',
     'prem.stat1':              'Versteckte Buchten',
     'prem.stat2':              'Länge Kap Kamenjak',
     'prem.stat3':              'Vom Flughafen Pula',
@@ -1443,6 +1448,7 @@ const LANG_DATA = {
     'prem.about.p1':           "Premantura ist ein Küstenort an der Südspitze Istriens, nahe Kap Kamenjak. Im Ort gibt es Geschäfte, Restaurants und Cafés.",
     'prem.about.p2':           "Kap Kamenjak ist vom Ort mit dem Auto, Fahrrad oder zu Fuß erreichbar.",
     'prem.about.p3':           "Vila Sanja liegt 300 m vom Ortszentrum entfernt.",
+    'prem.about.stay':         'Entdecken Sie die Unterkunftsmöglichkeiten in der Vila Sanja.',
     'prem.chk1':               'Supermarkt, Bäckerei & Apotheke im Dorf',
     'prem.chk2':               'Restaurants und Cafés an der Uferpromenade',
     'prem.chk3':               'Pula Stadtzentrum ~20 Min. mit dem Auto',
@@ -1539,7 +1545,7 @@ const LANG_DATA = {
     'bch.tips.getting.h4':'Anreise von der Vila Sanja',
     'bch.tips.getting.p': 'Der Eingang zum Kap Kamenjak ist etwa 5 Minuten mit dem Auto von der Vila Sanja entfernt. Folgen Sie den Schildern für "Rt Kamenjak" vom Dorf aus. Mit dem Fahrrad ist es möglich, erfordert aber Kondition, die Strecke im Park hat unebenes Gelände.',
     'bch.cta.p':     "Unterkünfte nahe Kap Kamenjak finden Sie bei den Buchungsoptionen.",
-    'bch.cta.book':  'Aufenthalt buchen →',
+    'bch.cta.book':  'Aufenthalt buchen',
     'bch.back':      'Zurück zu Premantura',
     'bch.cta.btn':   'Kontaktieren Sie uns zur Reiseplanung',
 
@@ -1574,7 +1580,7 @@ const LANG_DATA = {
     'atr.pulanight.p':   'Pula Nacht, eine beliebte Sommerabendveranstaltung, bei der sich die Altstadtstraßen mit Musik, Künstlern, Essensständen und Kultur füllen. Ein lebendiges Fest des Stadterbes.',
     'atr.gourmet.p':     "Märkte und Restaurantveranstaltungen mit istrischen Speisen, Wein und Olivenöl.",
     'atr.handmade.p':    "Ein Markt mit lokalem Schmuck, Keramik, Textilien, Lebensmitteln und Kunsthandwerk.",
-    'atr.back':          '← Zurück zu Premantura',
+    'atr.back':          'Zurück zu Premantura',
     'atr.bch.btn':       'Strände erkunden',
 
     /* TOWNS page */
@@ -1593,7 +1599,7 @@ const LANG_DATA = {
     'twn.peroj.desc':    'Ein ruhiges Dorf mit interessanter Geschichte, im 17. Jahrhundert von montenegrinischen Familien besiedelt, mit eigener orthodoxer Kirche. In der Nähe des Strandes von Peroj und mit Blick auf die Brijuni-Inseln.',
     'twn.soon.h2':    'Weitere Inhalte folgen bald',
     'twn.soon.p':     "Der Reiseführer behandelt Pula, Rovinj, Poreč, Motovun und weitere Orte in Istrien.",
-    'twn.back':       '← Zurück zu Premantura',
+    'twn.back':       'Zurück zu Premantura',
     'twn.bch.btn':    'Strände erkunden',
 
     /* SHARED - Map links */
@@ -1817,7 +1823,7 @@ document.addEventListener('DOMContentLoaded', () => {
   applyLang(lang);
 
   const menuToggle = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('nav');
+  const nav = document.querySelector('header nav');
   if (menuToggle && nav) {
     menuToggle.addEventListener('keydown', event => {
       if (event.key === 'Enter' || event.key === ' ') {
@@ -1886,7 +1892,7 @@ document.addEventListener('DOMContentLoaded', () => {
         applyLang(opt.dataset.lang);
         langLi.classList.remove('lang-open');
         const mT = document.querySelector('.menu-toggle');
-        const mN = document.querySelector('nav');
+        const mN = document.querySelector('header nav');
         if (mT) mT.classList.remove('active');
         if (mN) mN.classList.remove('active');
       });
@@ -2047,7 +2053,7 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 
   /* Clear mob-open when the sidebar nav closes */
-  var navEl = document.querySelector('nav');
+  var navEl = document.querySelector('header nav');
   if (navEl) {
     new MutationObserver(function() {
       if (!navEl.classList.contains('active')) closeMobDropdowns();

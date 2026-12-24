@@ -11,7 +11,7 @@
         en: {
             title: "Privacy settings", eyebrow: 'Vila Sanja · Your preferences',
             text: "This device stores your language, theme and privacy choices. Maps and guest reviews load only if you allow them.",
-            detail: 'Google Maps and Elfsight may receive your IP address and device details and use cookies. Browse freely without them, and change your mind anytime in Cookie settings.',
+            detail: 'Google Maps and Elfsight may receive your IP address and device details and use cookies. Browse freely without them and change your mind anytime in Cookie settings.',
             privacy: 'Read our privacy notice', cookieSettings: 'Cookie settings',
             accept: 'Allow all', reject: 'Reject optional', settings: 'Choose settings',
             settingsTitle: "Optional content settings", settingsIntro: "Choose whether to load the map and guest reviews.",

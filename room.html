@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="images/depo/logo.png">
+    <link rel="apple-touch-icon" href="images/depo/logo.png">
     <title>Double Room with Balcony in Premantura | Vila Sanja</title>
     <link rel="canonical" href="https://vilasanja.com/room.html">
     <meta name="description" content="Discover a cozy double room for 2 at Vila Sanja in Premantura, Istria, with a private balcony, air conditioning, free WiFi and parking.">
@@ -11,14 +12,15 @@
     <meta property="og:site_name" content="Vila Sanja">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Double Room with Balcony in Premantura | Vila Sanja">
-    <meta property="og:description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accomodations for all parties, just minutes from the sea and Cape Kamenjak.">
+    <meta property="og:description" content="Discover a cozy double room for 2 at Vila Sanja in Premantura, Istria, with a private balcony, air conditioning, free WiFi and parking.">
     <meta property="og:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
     <meta property="og:url" content="https://vilasanja.com/room.html">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Double Room with Balcony in Premantura | Vila Sanja">
-    <meta name="twitter:description" content="Stay at Vila Sanja in Premantura, Istria. Comfortable accomodations for all parties, just minutes from the sea and Cape Kamenjak.">
+    <meta name="twitter:description" content="Discover a cozy double room for 2 at Vila Sanja in Premantura, Istria, with a private balcony, air conditioning, free WiFi and parking.">
     <meta name="twitter:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
-    <link rel="stylesheet" href="styles.css?v=20261031-viber-links">
+    <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=20261225-polish">
     <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vs-theme')||'light')}catch(e){}</script>
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:image:alt" content="Vila Sanja accommodation in Premantura, Istria">
@@ -113,11 +115,11 @@
             <li class="nav-booking"><a href="contact.html" data-i18n="primary.cta">Contact for availability</a></li>
             <li><a href="index.html" data-i18n="nav.home">Home</a></li>
             <li class="dropdown">
-                <a href="accommodations.html" class="dropdown-toggle active" data-i18n="nav.accom">Accommodations</a>
+                <a href="accommodations.html" class="dropdown-toggle active" aria-current="page" data-i18n="nav.accom">Accommodations</a>
                 <ul class="dropdown-menu">
                     <li><a href="duplex-apartment.html" data-i18n="nav.duplex">Duplex Apartment</a></li>
                     <li><a href="one-bedroom.html" data-i18n="nav.apartment">Apartment</a></li>
-                    <li><a href="room.html" class="active" data-i18n="nav.room">Room</a></li>
+                    <li><a href="room.html" class="active" aria-current="page" data-i18n="nav.room">Room</a></li>
                 </ul>
             </li>
             <li><a href="reviews.html" data-i18n="nav.reviews">Reviews</a></li>
@@ -141,7 +143,7 @@
                 </ul>
             </li>
             <li>
-                <button class="dark-mode-toggle" id="dark-mode-btn" aria-label="Switch to dark mode"><i class="fa-solid fa-moon"></i><span class="dm-label">Dark mode</span></button>
+                <button type="button" class="dark-mode-toggle" id="dark-mode-btn" aria-label="Switch to dark mode"><i class="fa-solid fa-moon"></i><span class="dm-label">Dark mode</span></button>
             </li>
         </ul>
     </nav>
@@ -156,15 +158,15 @@
         <section class="room-gallery" data-gallery-folder="images/optimized/accom/room" data-stay-title="rm.hero" data-gallery-count="7">
         <h2 class="sr-only" data-i18n="gallery.label">Accommodation photographs</h2>
         <div class="gallery-main">
-            <button class="gallery-arrow left" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+            <button type="button" class="gallery-arrow left" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
             <img id="mainGalleryImage" src="images/optimized/accom/room/1.webp" alt="Room photo" width="1024" height="768" decoding="async" loading="eager" fetchpriority="high">
-            <button class="gallery-arrow right" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+            <button type="button" class="gallery-arrow right" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
         </div>
         <div class="gallery-thumbnails"></div>
     </section>
         <div class="room-desc">
             <h2 data-i18n="rm.h2">Room for 2 guests</h2>
-            <p data-i18n="rm.dtl.desc">This air-conditioned double room of 15 m² features a private bathroom with shower and hairdryer, and a terrace with garden views. The room has a flat-screen TV with cable channels, a private entrance, a refrigerator, kettle, kitchenware and free WiFi.</p>
+            <p data-i18n="rm.dtl.desc">This air-conditioned double room of 15 m² features a private bathroom with shower and hairdryer and a terrace with garden views. The room has a flat-screen TV with cable channels, a private entrance, a refrigerator, kettle, kitchenware and free WiFi.</p>
             <ul class="room-highlights">
 <li data-i18n="rm.l1">15 m², 2-person room</li>
 <li data-i18n="rm.l2">Private balcony</li>
@@ -239,10 +241,10 @@
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
     <div class="lb-wrap">
-        <button class="lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-        <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <button type="button" class="lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
         <img class="lightbox-img" id="lbImg" src="" alt="Gallery photo">
-        <button class="lb-btn lb-next" id="lbNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+        <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
     </div>
 </div>
 
@@ -260,6 +262,15 @@
             </div>
         </div>
     </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="accommodations.html" data-i18n="nav.accom">Accommodations</a>
+        <a href="premantura.html" data-i18n="nav.guide">Premantura Guide</a>
+        <a href="reviews.html" data-i18n="nav.reviews">Reviews</a>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="booking.html" data-i18n="nav.booknow">Book Now!</a>
+        <a href="rules.html" data-i18n="nav.rules">Rules</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+    </nav>
     <div class="footer-counter">
         <a href="https://info.flagcounter.com/fMiv" target="_blank" rel="noopener noreferrer" aria-label="Flag Counter visitor statistics">
             <img src="https://s01.flagcounter.com/count2/fMiv/bg_FFFFFF/txt_000000/border_FFFFFF/columns_4/maxflags_16/viewers_0/labels_0/pageviews_1/flags_0/percent_0/" alt="Flag Counter visitor statistics by country" loading="lazy" referrerpolicy="no-referrer">
@@ -272,30 +283,10 @@
     <div class="footer-copy">&copy; 2026 Matej Abramović. All rights reserved.</div>
 </footer>
 
-<script src="translations.js?v=20261031-grass-sway"></script>
-<script>
-const menuToggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('nav');
-menuToggle.addEventListener('click', () => {
-    menuToggle.classList.toggle('active');
-    nav.classList.toggle('active');
-});
-document.addEventListener('click', (e) => {
-    if (!nav.contains(e.target) && !menuToggle.contains(e.target)) {
-        menuToggle.classList.remove('active');
-        nav.classList.remove('active');
-    }
-});
-document.querySelectorAll('nav a:not(.lang-option):not(.lang-toggle):not(.dropdown-toggle)').forEach(link => {
-    link.addEventListener('click', () => {
-        menuToggle.classList.remove('active');
-        nav.classList.remove('active');
-    });
-});
-</script>
-<button class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
-<script src="privacy-consent.js?v=20261031-defined-bubbles"></script>
-<script src="gallery.js?v=20261031-preload"></script>
-<script src="site.js?v=20261031-booking-footer"></script>
+<script src="translations.js?v=20261225-polish"></script>
+<button type="button" class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="privacy-consent.js?v=20261225-polish"></script>
+<script src="gallery.js?v=20261225-polish"></script>
+<script src="site.js?v=20261225-polish"></script>
 </body>
 </html>
