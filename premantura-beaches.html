@@ -20,7 +20,7 @@
     <meta name="twitter:description" content="Discover Cape Kamenjak near Premantura: Adriatic beaches, rocky coves, nature trails and tips for exploring the coast during your Vila Sanja stay.">
     <meta name="twitter:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
     <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="styles.css?v=20261225-round2">
+    <link rel="stylesheet" href="styles.css?v=20261225-round3">
     <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vs-theme')||'light')}catch(e){}</script>
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:image:alt" content="Vila Sanja accommodation in Premantura, Istria">
@@ -470,7 +470,7 @@
     <div class="footer-copy">&copy; 2026 Matej Abramović. All rights reserved.</div>
 </footer>
 
-<script src="translations.js?v=20261225-round2"></script>
+<script src="translations.js?v=20261225-round3"></script>
 <script>
 (function() {
     var imgs = [
@@ -498,9 +498,11 @@
             el.style.opacity = '1';
         }, 200);
     }
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function startAuto() {
+        if (reduceMotion) return;
         if (autoTimer) clearInterval(autoTimer);
-        autoTimer = setInterval(function() { goTo(cur + 1); }, 5000);
+        autoTimer = setInterval(function() { if (!document.hidden) goTo(cur + 1); }, 5000);
     }
     function onManual(i) {
         goTo(i);
@@ -518,7 +520,7 @@
 })();
 </script>
 <button type="button" class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
-<script src="privacy-consent.js?v=20261225-round2"></script>
-<script src="site.js?v=20261225-round2"></script>
+<script src="privacy-consent.js?v=20261225-round3"></script>
+<script src="site.js?v=20261225-round3"></script>
 </body>
 </html>

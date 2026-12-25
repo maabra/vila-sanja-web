@@ -302,8 +302,8 @@ html.consent-open {
 .external-content-placeholder button {
     min-height: 44px;
     padding: 11px 22px;
-    background: rgb(30, 122, 130);
-    color: rgb(255, 255, 255);
+    background: var(--sea);
+    color: #fff8ec;
     border: 0;
     border-radius: 50px;
     font: 800 0.9rem Nunito, sans-serif;
@@ -331,9 +331,9 @@ html.consent-open {
     font: 700 0.86rem Nunito, sans-serif;
 }
 .privacy-languages button[aria-pressed="true"] {
-    background: rgb(30, 122, 130);
-    border-color: rgb(30, 122, 130);
-    color: rgb(255, 255, 255);
+    background: var(--sea);
+    border-color: var(--sea);
+    color: #fff8ec;
 }
 .privacy-language h1 {
     margin: 0px 0px 24px;
@@ -1295,7 +1295,7 @@ body .gallery-main img.is-swapping {
     border-left: 4px solid var(--sea-light);
 }
 .contact-block h2 {
-    color: var(--sea);
+    color: var(--sea-deep);
     margin: 0px 0px 14px;
 }
 .contact-block p, .contact-block li {
@@ -1406,7 +1406,7 @@ body .gallery-main img.is-swapping {
 }
 .rule-card h2 {
     font-size: 1.1rem;
-    color: var(--sea);
+    color: var(--sea-deep);
     margin: 0px 0px 12px;
     font-weight: 700;
     display: flex;
@@ -1897,7 +1897,7 @@ footer .wa-link:hover {
     background: none;
     border: 0;
     cursor: pointer;
-    color: var(--sea);
+    color: var(--sea-deep);
     font-size: 0.88rem;
     padding: 2px 6px;
     border-radius: 4px;
@@ -2115,12 +2115,12 @@ a.attr-card {
     align-items: center;
     gap: 5px;
     font-size: 0.78rem;
-    color: var(--sea);
-    font-weight: 600;
+    color: var(--sea-deep);
+    font-weight: 700;
     margin-top: 10px;
 }
 .attr-card:hover .attr-map-link {
-    color: var(--sea-deep);
+    color: var(--coral);
     text-decoration: underline;
 }
 .cat-heading {
@@ -2413,12 +2413,12 @@ a.town-card {
     align-items: center;
     gap: 5px;
     font-size: 0.82rem;
-    color: var(--sea);
-    font-weight: 600;
+    color: var(--sea-deep);
+    font-weight: 700;
     margin-top: 4px;
 }
 .town-card:hover .town-map-link {
-    color: var(--sea-deep);
+    color: var(--coral);
     text-decoration: underline;
 }
 .town-card-top {
@@ -2601,7 +2601,7 @@ a.town-card {
 }
 .apt-amen-col ul li::before {
     content: "✓";
-    color: var(--sea);
+    color: var(--sea-deep);
     font-weight: 700;
     font-size: 0.78rem;
     flex-shrink: 0;
@@ -5263,5 +5263,41 @@ html.nav-open .book-now {
     }
     .page-contact .contact-actions a {
         justify-content: center;
+    }
+}
+
+/* Clean printable layout for contact info, directions, and house rules */
+@media print {
+    header#site-header,
+    .deco,
+    .book-now,
+    .back-to-top,
+    .scroll-hint,
+    .gallery-arrow,
+    .gallery-expand,
+    .gallery-thumbnails,
+    .lightbox,
+    .guide-subnav,
+    .footer-nav,
+    .footer-counter,
+    .privacy-links,
+    .copy-email-btn,
+    .consent-panel {
+        display: none !important;
+    }
+    body {
+        background: #fff !important;
+        color: #111 !important;
+    }
+    main {
+        padding-top: 0 !important;
+    }
+    .section, .section-alt, .section-sea, .hero-mini, footer {
+        background: transparent !important;
+        box-shadow: none !important;
+        color: #111 !important;
+    }
+    a {
+        color: #111 !important;
     }
 }

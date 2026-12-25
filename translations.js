@@ -1715,9 +1715,9 @@ Object.assign(LANG_DATA.en, {"contact.call": "Call", "contact.sms": "SMS", "cont
 Object.assign(LANG_DATA.hr, {"contact.call": "Nazovi", "contact.sms": "SMS", "contact.email": "E-mail", "contact.name": "Vaše ime", "contact.arrival.title": "Lokacija i dolazak", "contact.arrival.text": "Javite domaćinima očekivano vrijeme dolaska i unaprijed dogovorite dolazak izvan navedenog vremena.", "contact.enquiry.title": "Upit za boravak", "contact.enquiry.note": "Pripremite upit, zatim ga pregledajte i pošaljite u svojem programu za e-poštu.", "contact.confirm": "Domaćini potvrđuju dostupnost i konačnu cijenu.", "contact.arrival": "Datum dolaska", "contact.departure": "Datum odlaska", "contact.guests": "Broj gostiju", "contact.any": "Još nisam odlučio/la", "contact.message": "Pitanja ili posebni zahtjevi", "contact.prepare": "Pripremi upit", "contact.preview": "Pregledajte upit", "contact.open": "Otvori u programu za e-poštu", "contact.copy": "Kopiraj upit", "contact.ready": "Upit je pripremljen. Pregledajte ga pa otvorite program za e-poštu kako biste ga poslali.", "contact.copied": "Upit je kopiran.", "contact.copyfailed": "Kopiranje nije dostupno. Označite i kopirajte tekst upita u nastavku.", "contact.dateerror": "Datum odlaska mora biti nakon datuma dolaska.", "contact.guesterror": "Ovaj smještaj prima najviše {count} gostiju.", "contact.subject": "Vila Sanja: upit za boravak", "contact.unspecified": "Nije navedeno", "contact.nights.one": "1 noćenje", "contact.nights.many": "{count} noćenja", "contact.maxguests": "Do {count} gostiju", "stay.other": "Ostali smještaj"});
 Object.assign(LANG_DATA.de, {"contact.call": "Anrufen", "contact.sms": "SMS", "contact.email": "E-Mail", "contact.name": "Ihr Name", "contact.arrival.title": "Lage und Anreise", "contact.arrival.text": "Teilen Sie den Gastgebern Ihre voraussichtliche Ankunftszeit mit und vereinbaren Sie eine Anreise außerhalb der angegebenen Zeiten im Voraus.", "contact.enquiry.title": "Anfrage für Ihren Aufenthalt", "contact.enquiry.note": "Bereiten Sie Ihre Anfrage vor, prüfen Sie diese und versenden Sie sie anschließend mit Ihrem E-Mail-Programm.", "contact.confirm": "Die Gastgeber bestätigen die Verfügbarkeit und den endgültigen Preis.", "contact.arrival": "Anreisedatum", "contact.departure": "Abreisedatum", "contact.guests": "Anzahl der Gäste", "contact.any": "Noch nicht entschieden", "contact.message": "Fragen oder besondere Wünsche", "contact.prepare": "Anfrage vorbereiten", "contact.preview": "Anfrage prüfen", "contact.open": "Im E-Mail-Programm öffnen", "contact.copy": "Anfrage kopieren", "contact.ready": "Ihre Anfrage ist vorbereitet. Prüfen Sie diese und öffnen Sie Ihr E-Mail-Programm zum Versenden.", "contact.copied": "Anfrage kopiert.", "contact.copyfailed": "Kopieren ist nicht verfügbar. Markieren und kopieren Sie den Anfragetext unten.", "contact.dateerror": "Die Abreise muss nach der Anreise liegen.", "contact.guesterror": "Diese Unterkunft bietet Platz für höchstens {count} Gäste.", "contact.subject": "Vila Sanja: Aufenthaltsanfrage", "contact.unspecified": "Nicht angegeben", "contact.nights.one": "1 Nacht", "contact.nights.many": "{count} Nächte", "contact.maxguests": "Bis zu {count} Gäste", "stay.other": "Weitere Unterkünfte"});
 
-Object.assign(LANG_DATA.en, {"ui.dark": "Dark mode", "ui.light": "Light mode", "ui.switchDark": "Switch to dark mode", "ui.switchLight": "Switch to light mode", "ui.menuOpen": "Open menu", "ui.menuClose": "Close menu", "ui.backToTop": "Back to top", "ui.skip": "Skip to content", "ui.copyEmail": "Copy email address"});
-Object.assign(LANG_DATA.hr, {"ui.dark": "Tamni način", "ui.light": "Svijetli način", "ui.switchDark": "Prebaci na tamni način", "ui.switchLight": "Prebaci na svijetli način", "ui.menuOpen": "Otvori izbornik", "ui.menuClose": "Zatvori izbornik", "ui.backToTop": "Povratak na vrh", "ui.skip": "Preskoči na sadržaj", "ui.copyEmail": "Kopiraj e-adresu"});
-Object.assign(LANG_DATA.de, {"ui.dark": "Dunkelmodus", "ui.light": "Heller Modus", "ui.switchDark": "Zum Dunkelmodus wechseln", "ui.switchLight": "Zum hellen Modus wechseln", "ui.menuOpen": "Menü öffnen", "ui.menuClose": "Menü schließen", "ui.backToTop": "Nach oben", "ui.skip": "Zum Inhalt springen", "ui.copyEmail": "E-Mail-Adresse kopieren"});
+Object.assign(LANG_DATA.en, {"ui.dark": "Dark mode", "ui.light": "Light mode", "ui.switchDark": "Switch to dark mode", "ui.switchLight": "Switch to light mode", "ui.menuOpen": "Open menu", "ui.menuClose": "Close menu", "ui.backToTop": "Back to top", "ui.skip": "Skip to content", "ui.copyEmail": "Copy email address", "ui.rights": "All rights reserved."});
+Object.assign(LANG_DATA.hr, {"ui.dark": "Tamni način", "ui.light": "Svijetli način", "ui.switchDark": "Prebaci na tamni način", "ui.switchLight": "Prebaci na svijetli način", "ui.menuOpen": "Otvori izbornik", "ui.menuClose": "Zatvori izbornik", "ui.backToTop": "Povratak na vrh", "ui.skip": "Preskoči na sadržaj", "ui.copyEmail": "Kopiraj e-adresu", "ui.rights": "Sva prava pridržana."});
+Object.assign(LANG_DATA.de, {"ui.dark": "Dunkelmodus", "ui.light": "Heller Modus", "ui.switchDark": "Zum Dunkelmodus wechseln", "ui.switchLight": "Zum hellen Modus wechseln", "ui.menuOpen": "Menü öffnen", "ui.menuClose": "Menü schließen", "ui.backToTop": "Nach oben", "ui.skip": "Zum Inhalt springen", "ui.copyEmail": "E-Mail-Adresse kopieren", "ui.rights": "Alle Rechte vorbehalten."});
 
 function applyLang(lang) {
   if (!LANG_DATA[lang]) lang = 'en';
@@ -1763,6 +1763,11 @@ function applyLang(lang) {
   });
   const dmBtn = document.getElementById('dark-mode-btn');
   if (dmBtn) updateDarkIcon(dmBtn, document.documentElement.getAttribute('data-theme') || 'light');
+  document.querySelectorAll('.footer-copy').forEach(el => {
+    if (T['ui.rights']) {
+      el.textContent = `\u00a9 ${new Date().getFullYear()} Matej Abramovi\u0107. ${T['ui.rights']}`;
+    }
+  });
   const mToggle = document.querySelector('.menu-toggle');
   const hNav = document.querySelector('header nav');
   if (mToggle && hNav) {
@@ -1827,6 +1832,7 @@ function attemptUpdateGuestRatingFromElfsight() {
 }
 
 function scheduleGuestRatingUpdate(retries = 12, delay = 500) {
+  if (!document.getElementById('guest-rating-value')) return;
   if (attemptUpdateGuestRatingFromElfsight()) return;
   if (retries > 0) {
     setTimeout(() => scheduleGuestRatingUpdate(retries - 1, delay), delay);
