@@ -20,7 +20,7 @@
     <meta name="twitter:description" content="Discover Cape Kamenjak near Premantura: Adriatic beaches, rocky coves, nature trails and tips for exploring the coast during your Vila Sanja stay.">
     <meta name="twitter:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
     <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="styles.css?v=20261225-mobile-ux">
+    <link rel="stylesheet" href="styles.css?v=20261225-galleries">
     <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vs-theme')||'light')}catch(e){}</script>
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:image:alt" content="Vila Sanja accommodation in Premantura, Istria">
@@ -262,11 +262,11 @@
                 <figure class="zz-figure">
                     <div class="slideshow-wrap">
                         <img id="safari-img" loading="lazy" src="images/optimized/near/kamenjak/safari bar 1.webp" alt="Safari Bar at Cape Kamenjak" class="beach-photo" width="840" height="473" decoding="async">
-                        <div class="slideshow-dots">
-                            <span class="sdot active"></span>
-                            <span class="sdot"></span>
-                            <span class="sdot"></span>
-                            <span class="sdot"></span>
+                        <div class="slideshow-dots" role="group" aria-label="Safari Bar photos">
+                            <button type="button" class="sdot active" aria-label="Show photo 1" aria-pressed="true"></button>
+                            <button type="button" class="sdot" aria-label="Show photo 2" aria-pressed="false"></button>
+                            <button type="button" class="sdot" aria-label="Show photo 3" aria-pressed="false"></button>
+                            <button type="button" class="sdot" aria-label="Show photo 4" aria-pressed="false"></button>
                         </div>
                     </div>
                 </figure>
@@ -470,17 +470,19 @@
     <div class="footer-copy">&copy; 2026 Matej Abramović. All rights reserved.</div>
 </footer>
 
-<script src="translations.js?v=20261225-mobile-ux"></script>
+<script src="translations.js?v=20261225-galleries"></script>
 <script>
 (function() {
     var imgs = [
         'images/optimized/near/kamenjak/safari bar 1.webp',
-        'images/near/kamenjak/safari bar 2.jpg',
-        'images/near/kamenjak/safari bar 3.jpg',
-        'images/near/kamenjak/safari bar 4.jpg'
+        'images/optimized/near/kamenjak/safari bar 2.webp',
+        'images/optimized/near/kamenjak/safari bar 3.webp',
+        'images/optimized/near/kamenjak/safari bar 4.webp'
     ];
+    imgs.forEach(function(src) { var photo = new Image(); photo.fetchPriority = 'low'; photo.src = src; });
     var cur = 0;
     var el = document.getElementById('safari-img');
+    var wrap = el ? el.closest('.slideshow-wrap') : null;
     var dots = document.querySelectorAll('.slideshow-dots .sdot');
     var autoTimer = null;
     var cooldownTimer = null;
@@ -489,9 +491,12 @@
         el.style.opacity = '0';
         setTimeout(function() {
             el.src = imgs[cur];
-            dots.forEach(function(d, j) { d.classList.toggle('active', j === cur); });
+            dots.forEach(function(d, j) {
+                d.classList.toggle('active', j === cur);
+                d.setAttribute('aria-pressed', String(j === cur));
+            });
             el.style.opacity = '1';
-        }, 250);
+        }, 200);
     }
     function startAuto() {
         if (autoTimer) clearInterval(autoTimer);
@@ -503,13 +508,17 @@
         clearTimeout(cooldownTimer);
         cooldownTimer = setTimeout(startAuto, 10000);
     }
+    if (wrap) {
+        wrap._slideNext = function() { onManual(cur + 1); };
+        wrap._slidePrev = function() { onManual(cur - 1); };
+    }
     if (el) { el.style.cursor = 'pointer'; el.addEventListener('click', function() { onManual(cur + 1); }); }
     dots.forEach(function(d, j) { d.addEventListener('click', function() { onManual(j); }); });
     startAuto();
 })();
 </script>
 <button type="button" class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
-<script src="privacy-consent.js?v=20261225-mobile-ux"></script>
-<script src="site.js?v=20261225-mobile-ux"></script>
+<script src="privacy-consent.js?v=20261225-galleries"></script>
+<script src="site.js?v=20261225-galleries"></script>
 </body>
 </html>
