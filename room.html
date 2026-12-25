@@ -20,7 +20,7 @@
     <meta name="twitter:description" content="Discover a cozy double room for 2 at Vila Sanja in Premantura, Istria, with a private balcony, air conditioning, free WiFi and parking.">
     <meta name="twitter:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
     <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="styles.css?v=20261225-round3">
+    <link rel="stylesheet" href="styles.css?v=20261225-gallery-below">
     <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vs-theme')||'light')}catch(e){}</script>
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:image:alt" content="Vila Sanja accommodation in Premantura, Istria">
@@ -155,15 +155,11 @@
     </section>
 
     <section class="room-intro">
-        <section class="room-gallery" data-gallery-folder="images/optimized/accom/room" data-stay-title="rm.hero" data-gallery-count="7">
-        <h2 class="sr-only" data-i18n="gallery.label">Accommodation photographs</h2>
-        <div class="gallery-main">
-            <button type="button" class="gallery-arrow left" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
-            <img id="mainGalleryImage" src="images/optimized/accom/room/1.webp" alt="Room photo" width="1024" height="768" decoding="async" loading="eager" fetchpriority="high">
-            <button type="button" class="gallery-arrow right" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="room-image">
+            <a href="#gallery" class="room-hero-link">
+                <img src="images/optimized/accom/room/1.webp" alt="Double Room with Balcony" width="1024" height="768" decoding="async" loading="eager" fetchpriority="high">
+            </a>
         </div>
-        <div class="gallery-thumbnails"></div>
-    </section>
         <div class="room-desc">
             <h2 data-i18n="rm.h2">Room for 2 guests</h2>
             <p data-i18n="rm.dtl.desc">This air-conditioned double room of 15 m² features a private bathroom with shower and hairdryer and a terrace with garden views. The room has a flat-screen TV with cable channels, a private entrance, a refrigerator, kettle, kitchenware and free WiFi.</p>
@@ -172,7 +168,7 @@
 <li data-i18n="rm.l2">Private balcony</li>
 <li data-i18n="rm.l3">Private bathroom with shower</li>
 </ul>
-
+            <a href="#gallery" class="room-gallery-jump" data-i18n="gallery.label">Accommodation photographs</a>
         </div>
     </section>
 
@@ -235,7 +231,21 @@
             </div>
         </div>
     </section>
-<section class="section"><div class="inner"><div class="stay-access"><h3 data-i18n="stay.access">Access information</h3><p data-i18n="stay.stairs">Access to the upper floor is by stairs. Please contact the hosts to discuss access requirements before booking.</p></div><nav class="stay-siblings" aria-label="Other accommodations"><span class="stay-siblings-label" data-i18n="stay.other">Other accommodations</span><div class="stay-siblings-links"><a href="duplex-apartment.html" data-i18n="dpl.hero">Duplex Apartment</a><a href="one-bedroom.html" data-i18n="apt.hero">One-Bedroom Apartment</a></div></nav></div></section>
+    <section class="section room-gallery-section" id="gallery" aria-labelledby="gallery-heading">
+        <div class="inner">
+            <h2 class="page-section-title" id="gallery-heading" data-i18n="gallery.label">Accommodation photographs</h2>
+            <div class="room-gallery" data-gallery-folder="images/optimized/accom/room" data-stay-title="rm.hero" data-gallery-count="7">
+                <div class="gallery-main">
+                    <button type="button" class="gallery-arrow left" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+                    <img id="mainGalleryImage" src="images/optimized/accom/room/1.webp" alt="Room photo" width="1024" height="768" decoding="async" loading="lazy">
+                    <button type="button" class="gallery-arrow right" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="gallery-thumbnails"></div>
+            </div>
+            <div class="stay-access"><h3 data-i18n="stay.access">Access information</h3><p data-i18n="stay.stairs">Access to the upper floor is by stairs. Please contact the hosts to discuss access requirements before booking.</p></div>
+            <nav class="stay-siblings" aria-label="Other accommodations"><span class="stay-siblings-label" data-i18n="stay.other">Other accommodations</span><div class="stay-siblings-links"><a href="duplex-apartment.html" data-i18n="dpl.hero">Duplex Apartment</a><a href="one-bedroom.html" data-i18n="apt.hero">One-Bedroom Apartment</a></div></nav>
+        </div>
+    </section>
 <section class="section-sea stay-booking"><div class="inner"><h2 class="section-title" data-i18n="stay.booking">Availability and reservations</h2><a href="contact.html?unit=rm.hero#enquiry" class="cta-button" data-i18n="primary.cta">Contact for availability</a></div></section>
 </main>
 
@@ -283,10 +293,10 @@
     <div class="footer-copy">&copy; 2026 Matej Abramović. All rights reserved.</div>
 </footer>
 
-<script src="translations.js?v=20261225-round3"></script>
+<script src="translations.js?v=20261225-gallery-below"></script>
 <button type="button" class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
-<script src="privacy-consent.js?v=20261225-round3"></script>
-<script src="gallery.js?v=20261225-round3"></script>
-<script src="site.js?v=20261225-round3"></script>
+<script src="privacy-consent.js?v=20261225-gallery-below"></script>
+<script src="gallery.js?v=20261225-gallery-below"></script>
+<script src="site.js?v=20261225-gallery-below"></script>
 </body>
 </html>

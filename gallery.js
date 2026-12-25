@@ -124,7 +124,7 @@
             else enlarged.src = nextSrc;
         }
         update();
-        if (userTriggered && buttons[current] && typeof buttons[current].scrollIntoView === 'function') {
+        if (userTriggered && thumbnails.scrollWidth > thumbnails.clientWidth + 4 && buttons[current] && typeof buttons[current].scrollIntoView === 'function') {
             buttons[current].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
         }
         if (box.classList.contains('open') && lbButtons[current] && typeof lbButtons[current].scrollIntoView === 'function') {
