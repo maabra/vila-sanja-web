@@ -134,7 +134,7 @@ const LANG_DATA = {
     'abt.f8.l1':'Free private parking on site',
     'abt.f9.l1':'Private check-in/out','abt.f9.l2':'Express check-in/out',
     'abt.f10.l1':'Flat-screen TV',     'abt.f10.l2':'Cable channels',
-    'abt.f11.l1':'Pets welcome (charges may apply)',
+    'abt.f11.l1':'Pets allowed (charges may apply)',
     'abt.f12.l1':'Air conditioning',   'abt.f12.l2':'Tiled floor',          'abt.f12.l3':'Heating',
     'abt.f12.l4':'Private entrance',   'abt.f12.l5':'Non-smoking rooms',    'abt.f12.l6':'Iron',
     'abt.f13.l1':'Fire extinguishers', 'abt.f13.l2':'Key access',
@@ -341,7 +341,7 @@ const LANG_DATA = {
     'rl.faq.q3':      'How far is the nearest beach?',
     'rl.faq.a3':      'The nearest beach is approximately 600-900 meters from Vila Sanja. Cape Kamenjak Nature Park entrance is also nearby.',
     'rl.faq.q4':      'What are the prices at Vila Sanja?',
-    'rl.faq.a4':      'Prices vary depending on your stay dates, accommodation type and group size. Check current availability and prices on Booking.com.',
+    'rl.faq.a4':      'Prices vary depending on your stay dates, accommodation type and group size. Contact us directly for current availability and prices.',
     'rl.faq.q5':      'Is parking available?',
     'rl.faq.a5':      'Yes, free private parking is available on site in the villa\'s courtyard.',
 
@@ -478,7 +478,7 @@ const LANG_DATA = {
     'atr.crumb':         'Local Attractions',
     'atr.intro':         "A guide to historical sites, natural areas and events near Premantura and Pula.",
     'atr.cat.roman':     'Roman Pula & Historic Sites',
-    'atr.arena.fig':     'Pulska arena, jedan od najočuvanijih rimskih amfiteatara na svijetu.',
+    'atr.arena.fig':     'Pula Arena, one of the best-preserved Roman amphitheatres in the world.',
     'atr.arena.p':       "A Roman amphitheatre built in the 1st century AD. It hosts the Pula Film Festival and concerts.",
     'atr.arena.loc':     'Pula city centre · ~20 min by car',
     'atr.forum.p':       "A square in the old town of Pula, next to the Temple of Augustus and the Town Hall.",
@@ -714,7 +714,7 @@ const LANG_DATA = {
     'dpl.l1': 'Do 4 + 2 osobe',               'dpl.l2': 'Dvije etaže, prostran raspored',
     'dpl.l3': 'Potpuna kuhinja s blagovaonicom','dpl.l4': 'Dva privatna balkona',
     'dpl.l5': 'Klima uređaj i grijanje',       'dpl.l6': 'Privatna kupaonica s fenomom',
-    'dpl.l7': 'Flat-screen TV, WiFi',          'dpl.l8': 'Ormar, posteljina je osigurana',
+    'dpl.l7': 'TV ravnog ekrana, WiFi',          'dpl.l8': 'Ormar, posteljina je osigurana',
     'dpl.l9': 'Besplatni privatni parking',    'dpl.l10': 'Kućni ljubimci dobrodošli (može se naplatiti)',
 
     /* DUPLEX - Detailed section */
@@ -1417,7 +1417,7 @@ const LANG_DATA = {
     'rl.faq.q3':      'Wie weit ist der nächste Strand?',
     'rl.faq.a3':      'Der nächste Strand ist etwa 600-900 Meter von Vila Sanja entfernt. Der Eingang zum Naturpark Kap Kamenjak ist ebenfalls in der Nähe.',
     'rl.faq.q4':      'Was kosten die Unterkünfte in Vila Sanja?',
-    'rl.faq.a4':      'Die Preise variieren je nach Aufenthaltsdaten, Unterkunftsart und Gruppengröße. Aktuelle Verfügbarkeit und Preise auf Booking.com.',
+    'rl.faq.a4':      'Die Preise variieren je nach Aufenthaltsdaten, Unterkunftsart und Gruppengröße. Kontaktieren Sie uns direkt für aktuelle Verfügbarkeit und Preise.',
     'rl.faq.q5':      'Ist Parken möglich?',
     'rl.faq.a5':      'Ja, kostenfreier Privatparkplatz steht auf dem Gelände im Innenhof zur Verfügung.',
 
@@ -1861,8 +1861,11 @@ document.addEventListener('DOMContentLoaded', () => {
       const T = LANG_DATA[document.documentElement.lang] || LANG_DATA.en;
       menuToggle.setAttribute('aria-expanded', String(isOpen));
       menuToggle.setAttribute('aria-label', isOpen ? (T['ui.menuClose'] || 'Close menu') : (T['ui.menuOpen'] || 'Open menu'));
-      if (!isOpen) {
-        document.querySelectorAll('nav .dropdown').forEach(item => {
+      if (isOpen) {
+        const header = document.getElementById('site-header');
+        if (header) header.style.transform = '';
+      } else {
+        document.querySelectorAll('header nav .dropdown').forEach(item => {
           item.classList.remove('mob-open', 'lang-open');
           const toggle = item.querySelector('.dropdown-toggle');
           if (toggle) toggle.setAttribute('aria-expanded', 'false');
@@ -1881,10 +1884,15 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('keydown', event => {
       if (event.key !== 'Escape') return;
       const wasOpen = nav.classList.contains('active');
+      const langOpenLi = document.querySelector('header nav .dropdown.lang-open');
       nav.classList.remove('active');
       menuToggle.classList.remove('active');
       syncMenuState();
       if (wasOpen) menuToggle.focus();
+      else if (langOpenLi) {
+        const lt = document.getElementById('lang-current');
+        if (lt) lt.focus();
+      }
     });
     window.matchMedia('(max-width: 1200px)').addEventListener('change', () => {
       nav.classList.remove('active');
@@ -1917,6 +1925,7 @@ document.addEventListener('DOMContentLoaded', () => {
         e.preventDefault();
         applyLang(opt.dataset.lang);
         langLi.classList.remove('lang-open');
+        langToggle.setAttribute('aria-expanded', 'false');
         const mT = document.querySelector('.menu-toggle');
         const mN = document.querySelector('header nav');
         if (mT) mT.classList.remove('active');
@@ -1953,9 +1962,15 @@ document.addEventListener('DOMContentLoaded', () => {
     var lastY = window.scrollY;
     window.addEventListener('scroll', function() {
       if (window.innerWidth > 1200) { hdr.style.transform = ''; return; }
-      var y = window.scrollY;
-      const interacting = document.querySelector('nav.active') || document.documentElement.classList.contains('consent-open');
-      hdr.style.transform = (!interacting && y > lastY && y > 80) ? 'translateY(-100%)' : '';
+      var y = Math.max(0, window.scrollY);
+      const interacting = document.querySelector('header nav.active') || document.documentElement.classList.contains('consent-open');
+      if (interacting || y <= 80) {
+        hdr.style.transform = '';
+        lastY = y;
+        return;
+      }
+      if (Math.abs(y - lastY) < 6) return;
+      hdr.style.transform = (y > lastY) ? 'translateY(-100%)' : '';
       lastY = y;
     }, { passive: true });
   })();
@@ -2106,15 +2121,14 @@ document.addEventListener('DOMContentLoaded', function() {
     );
   }
 
-  /* ── Index slideshow ── */
-  var slideshowWrap = document.querySelector('.slideshow-wrap');
-  if (slideshowWrap) {
+  /* ── Slideshows ── */
+  document.querySelectorAll('.slideshow-wrap').forEach(function(slideshowWrap) {
     addSwipe(
       slideshowWrap,
       function() { if (slideshowWrap._slideNext) slideshowWrap._slideNext(); },
       function() { if (slideshowWrap._slidePrev) slideshowWrap._slidePrev(); }
     );
-  }
+  });
 });
 
 /* === REVEAL ON SCROLL === */

@@ -194,7 +194,11 @@
     main.addEventListener('keydown', event => {
         if (event.key === 'Enter' || event.key === ' ') {
             event.preventDefault(); openLightbox(current);
-        } else if (event.key === 'ArrowRight') {
+        }
+    });
+    gallery.addEventListener('keydown', event => {
+        if (box.classList.contains('open')) return;
+        if (event.key === 'ArrowRight') {
             event.preventDefault(); show(current + 1, true);
         } else if (event.key === 'ArrowLeft') {
             event.preventDefault(); show(current - 1, true);
