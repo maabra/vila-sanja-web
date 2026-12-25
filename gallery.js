@@ -225,5 +225,4 @@
     document.addEventListener('site:language', update);
     update();
     requestAnimationFrame(() => syncStripFade(thumbnails));
-    preloadNeighbours();
 })();

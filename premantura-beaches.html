@@ -20,7 +20,7 @@
     <meta name="twitter:description" content="Discover Cape Kamenjak near Premantura: Adriatic beaches, rocky coves, nature trails and tips for exploring the coast during your Vila Sanja stay.">
     <meta name="twitter:image" content="https://vilasanja.com/images/index/Vila%20Sanja_banner.png">
     <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="styles.css?v=20261225-gallery-below">
+    <link rel="stylesheet" href="styles.css?v=20261225-mobile-performance">
     <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vs-theme')||'light')}catch(e){}</script>
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:image:alt" content="Vila Sanja accommodation in Premantura, Istria">
@@ -479,13 +479,13 @@
         'images/optimized/near/kamenjak/safari bar 3.webp',
         'images/optimized/near/kamenjak/safari bar 4.webp'
     ];
-    imgs.forEach(function(src) { var photo = new Image(); photo.fetchPriority = 'low'; photo.src = src; });
     var cur = 0;
     var el = document.getElementById('safari-img');
     var wrap = el ? el.closest('.slideshow-wrap') : null;
     var dots = document.querySelectorAll('.slideshow-dots .sdot');
     var autoTimer = null;
     var cooldownTimer = null;
+    var slideshowVisible = !wrap || !('IntersectionObserver' in window);
     function goTo(i) {
         cur = ((i % imgs.length) + imgs.length) % imgs.length;
         el.style.opacity = '0';
@@ -500,9 +500,9 @@
     }
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function startAuto() {
-        if (reduceMotion) return;
+        if (reduceMotion || !slideshowVisible) return;
         if (autoTimer) clearInterval(autoTimer);
-        autoTimer = setInterval(function() { if (!document.hidden) goTo(cur + 1); }, 5000);
+        autoTimer = setInterval(function() { if (!document.hidden && slideshowVisible) goTo(cur + 1); }, 5000);
     }
     function onManual(i) {
         goTo(i);
@@ -516,7 +516,19 @@
     }
     if (el) { el.style.cursor = 'pointer'; el.addEventListener('click', function() { onManual(cur + 1); }); }
     dots.forEach(function(d, j) { d.addEventListener('click', function() { onManual(j); }); });
-    startAuto();
+    if (wrap && 'IntersectionObserver' in window) {
+        var slideshowObserver = new IntersectionObserver(function(entries) {
+            slideshowVisible = entries[0].isIntersecting;
+            if (slideshowVisible) {
+                startAuto();
+            } else {
+                clearInterval(autoTimer); autoTimer = null;
+            }
+        }, { rootMargin: '100px' });
+        slideshowObserver.observe(wrap);
+    } else {
+        startAuto();
+    }
 })();
 </script>
 <button type="button" class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>

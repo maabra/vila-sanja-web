@@ -1,5 +1,5 @@
 /* Shared site styles: palette, components, layout and responsive behaviour. */
-@font-face { font-family: Nunito; src: url("fonts/nunito-variable.ttf") format("truetype"); font-style: normal; font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: Nunito; src: url("fonts/nunito-latin-ext.woff2") format("woff2"); font-style: normal; font-weight: 200 1000; font-display: swap; }
 :root {
     --sun-lt: #FFF3C4;
     --sky: #A8D8F0;
@@ -5392,5 +5392,22 @@ html.nav-open .book-now {
     }
     a {
         color: #111 !important;
+    }
+}
+
+@media (max-width: 750px) {
+    .deco-r {
+        display: none;
+        background-image: none;
+    }
+    .consent-panel::backdrop,
+    .gallery-arrow,
+    .lightbox,
+    .lb-btn,
+    .lb-close,
+    .gallery-expand,
+    .gallery-counter {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
     }
 }

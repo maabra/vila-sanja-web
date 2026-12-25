@@ -1,6 +1,7 @@
 """Regression checks for shared design, gallery access and widget independence."""
 import unittest
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 import browser_edge_cases as fixture
 ORIGIN = fixture.ORIGIN
 
@@ -77,6 +78,28 @@ class Refinement(unittest.TestCase):
             self.page.keyboard.press('Enter')
             self.assertTrue(self.page.locator('#mainGalleryImage').get_attribute('src').endswith('/3.webp'))
 
+    def test_gallery_neighbours_wait_for_user_interaction(self):
+        requested = set()
+        self.page.on('request', lambda request: requested.add(unquote(urlparse(request.url).path)))
+        self.site.go('duplex-apartment.html', consent=False)
+        self.assertNotIn('/images/optimized/accom/apt2/2.webp', requested)
+        self.assertNotIn('/images/optimized/accom/apt2/34.webp', requested)
+        self.page.locator('.gallery-arrow.right').click()
+        self.assertTrue(self.page.locator('#mainGalleryImage').get_attribute('src').endswith('/2.webp'))
+        self.assertIn('/images/optimized/accom/apt2/2.webp', requested)
+
+    def test_slideshow_images_are_loaded_on_demand(self):
+        requested = set()
+        self.page.on('request', lambda request: requested.add(unquote(urlparse(request.url).path)))
+        self.site.go('index.html', consent=False)
+        self.assertNotIn('/images/optimized/index/fronthouse2.webp', requested)
+        self.site.go('premantura-beaches.html', consent=False)
+        for number in (2, 3, 4):
+            self.assertNotIn(f'/images/optimized/near/kamenjak/safari bar {number}.webp', requested)
+        self.page.locator('.slideshow-dots .sdot').nth(3).click()
+        self.page.wait_for_function("() => decodeURIComponent(document.getElementById('safari-img').src).endsWith('safari bar 4.webp')")
+        self.assertIn('/images/optimized/near/kamenjak/safari bar 4.webp', requested)
+
     def test_large_edge_flowers_fade_and_home_booking_stays_fixed(self):
         self.site.go(consent=False)
         self.page.set_viewport_size({'width': 1440, 'height': 1000})
@@ -86,7 +109,10 @@ class Refinement(unittest.TestCase):
         self.assertEqual(foliage['size'], '340px auto')
         self.page.set_viewport_size({'width': 390, 'height': 844})
         self.assertEqual(self.page.locator('.book-now').evaluate('(e)=>getComputedStyle(e).position'), 'fixed')
-        self.assertLess(float(self.page.locator('.deco-r').evaluate('(e)=>getComputedStyle(e).opacity')), .2)
+        foliage = self.page.locator('.deco-r').evaluate('(e)=>({display:getComputedStyle(e).display,background:getComputedStyle(e).backgroundImage})')
+        self.assertEqual(foliage, {'display': 'none', 'background': 'none'})
+        self.site.go('duplex-apartment.html', consent=False)
+        self.assertEqual(self.page.locator('.gallery-arrow').first.evaluate('(e)=>getComputedStyle(e).backdropFilter'), 'none')
 
     def test_direct_contact_first_and_counter_failure_does_not_block_contacts(self):
         self.site.go('booking.html', consent=False)
