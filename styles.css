@@ -1700,7 +1700,7 @@ footer a:hover {
     .menu-toggle {
         display: flex;
     }
-    nav {
+    header nav {
         position: fixed;
         top: 70px;
         right: -100%;
@@ -1709,62 +1709,70 @@ footer a:hover {
         visibility: hidden;
         background: var(--sea-deep);
         border-top: 1px solid rgba(255, 255, 255, 0.14);
-        padding: 18px 16px 28px;
+        padding: 18px 16px max(28px, env(safe-area-inset-bottom));
         box-sizing: border-box;
         transition: right 0.3s, visibility 0.3s;
         overflow-y: auto;
         overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
     }
-    nav.active {
+    header nav.active {
         right: 0px;
         visibility: visible;
     }
-    nav ul {
+    header nav ul {
         flex-direction: column;
         align-items: flex-start;
         gap: 0px;
     }
-    nav ul li {
+    header nav ul li {
         width: 100%;
         margin: 0px 0px 4px;
     }
-    .dropdown-menu li {
+    header nav .dropdown-menu li {
         margin: 0px;
     }
-    nav ul li a, nav ul li .dropdown-toggle {
+    header nav ul li a, header nav ul li .dropdown-toggle {
         width: 100%;
         box-sizing: border-box;
     }
-    .dropdown-menu {
+    header nav .dropdown-menu {
         position: static;
         top: auto;
         left: auto;
-        width: 100%;
+        width: auto;
         transform: none;
-        box-shadow: rgba(0, 0, 0, 0.3) 0px 6px 18px;
-        border-radius: 8px;
-        border-top-width: medium;
-        border-top-style: none;
-        border-top-color: currentcolor;
-        padding-top: 0px;
-        background: var(--sea-deep);
+        box-shadow: none;
+        border-radius: 0px;
+        border: 0px;
+        border-left: 2px solid rgba(234, 211, 154, 0.45);
+        margin: 4px 0px 8px 14px;
+        padding: 2px 0px 2px 10px;
+        background: transparent;
         z-index: 10;
     }
-    .dropdown-menu a {
-        padding-left: 16px;
-        color: var(--white);
+    header nav .dropdown-menu a {
+        padding-left: 12px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: rgba(255, 248, 236, 0.9);
     }
-    .dropdown-menu a:hover, .dropdown-menu a.active {
-        background: rgba(255, 255, 255, 0.2);
+    header nav .dropdown-menu a:hover, header nav .dropdown-menu a.active {
+        background: rgba(255, 255, 255, 0.16);
         color: var(--sun);
+    }
+    header nav li:has(.lang-toggle) {
+        margin-top: 10px;
+        padding-top: 12px;
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
     }
     header {
         padding: 0px 20px;
     }
-    nav li.dropdown:not(.mob-open):not(.lang-open) > .dropdown-menu {
+    header nav li.dropdown:not(.mob-open):not(.lang-open) > .dropdown-menu {
         display: none;
     }
-    nav li.dropdown.mob-open > .dropdown-menu {
+    header nav li.dropdown.mob-open > .dropdown-menu {
         display: block;
     }
 }
@@ -4171,6 +4179,7 @@ body .gallery-main {
     aspect-ratio: 4 / 3;
     background: var(--sand-mid);
     border-radius: 4px;
+    touch-action: pan-y;
 }
 body .gallery-main img {
     width: 100%;
@@ -4187,6 +4196,8 @@ body .gallery-thumbnails {
     padding: 4px 2px 10px;
     gap: 10px;
     scrollbar-width: thin;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
 }
 .gallery-thumb-button {
     flex: 0 0 64px;
@@ -4195,6 +4206,7 @@ body .gallery-thumbnails {
     background: transparent;
     cursor: pointer;
     border-radius: var(--radius);
+    scroll-snap-align: center;
 }
 body .gallery-thumb {
     width: 64px;
@@ -4394,16 +4406,32 @@ body .footer-icons {
         bottom: max(16px, env(safe-area-inset-bottom));
         width: auto;
         max-width: calc(100% - 32px);
-        min-height: 52px;
-        padding: 12px 22px;
+        min-height: 46px;
+        padding: 10px 18px;
+        font-size: 0.92rem;
         margin: 0;
         text-align: center;
         opacity: 1;
         transform: none;
     }
-    body footer { padding-bottom: 100px; }
+    body.page-contact .book-now,
+    html.input-focused .book-now {
+        opacity: 0;
+        pointer-events: none;
+    }
+    body footer { padding-bottom: 92px; }
     body .back-to-top {
-        display: none;
+        display: flex;
+        left: 16px;
+        right: auto;
+        bottom: max(16px, env(safe-area-inset-bottom));
+        width: 44px;
+        height: 44px;
+    }
+    html.nav-open body .back-to-top,
+    html.input-focused body .back-to-top {
+        opacity: 0;
+        pointer-events: none;
     }
     body .booking-card > p {
         min-height: 0px;
@@ -5060,6 +5088,67 @@ html.nav-open .book-now {
     .scroll-hint {
         left: 20px;
         transform: none;
-        bottom: 26px;
+        bottom: 24px;
+    }
+
+    /* Mobile touch ergonomics: 44px tap targets and thumb-friendly layouts */
+    .info-card a,
+    .page-contact .contact-number,
+    .page-contact .contact-email-row a,
+    .page-contact .contact-location-actions > a:not(.cta-button),
+    .page-contact .contact-enquiry-intro a,
+    .bch-map-link,
+    .attr-map-link,
+    footer .footer-nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+    .guide-top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .guide-subnav {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        max-width: 100%;
+        padding: 2px 0 6px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+    .guide-subnav::-webkit-scrollbar {
+        display: none;
+    }
+    .guide-subnav a {
+        flex-shrink: 0;
+        min-height: 44px;
+        padding: 8px 16px;
+    }
+    .page-contact .enquiry-form button[type="submit"],
+    .page-contact .enquiry-result-actions > * {
+        width: 100%;
+        justify-content: center;
+    }
+    .stay-siblings {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .stay-siblings-links {
+        width: 100%;
+    }
+    .stay-siblings-links a {
+        flex: 1 1 auto;
+        justify-content: center;
+    }
+}
+@media (max-width: 520px) {
+    .page-contact .contact-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+    .page-contact .contact-actions a {
+        justify-content: center;
     }
 }

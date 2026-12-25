@@ -37,6 +37,19 @@
             if (target) target.scrollIntoView({ behavior: 'smooth' });
         });
     }
+    document.addEventListener('focusin', event => {
+        if (event.target && event.target.matches('input, textarea, select')) {
+            document.documentElement.classList.add('input-focused');
+        }
+    });
+    document.addEventListener('focusout', () => {
+        requestAnimationFrame(() => {
+            const active = document.activeElement;
+            if (!active || !active.matches('input, textarea, select')) {
+                document.documentElement.classList.remove('input-focused');
+            }
+        });
+    });
     const counter = document.querySelector('.footer-counter img');
     if (counter) {
         const failed = () => {
