@@ -448,23 +448,28 @@
         });
     }
 
-    function setPrivacyLanguage(nextLanguage) {
+    function syncPrivacyLanguageView(nextLanguage) {
         language = messages[nextLanguage] ? nextLanguage : 'en';
-        if (typeof window.applyLang === 'function') window.applyLang(language);
         document.querySelectorAll('[data-privacy-language]').forEach(function (section) {
             section.hidden = section.dataset.privacyLanguage !== language;
         });
         document.querySelectorAll('[data-privacy-lang-button]').forEach(function (button) {
             button.setAttribute('aria-pressed', String(button.dataset.privacyLangButton === language));
         });
+        refreshLanguageLabels();
+        refreshOpenPanel();
+    }
+
+    function setPrivacyLanguage(nextLanguage) {
+        language = messages[nextLanguage] ? nextLanguage : 'en';
+        if (typeof window.applyLang === 'function') window.applyLang(language);
+        syncPrivacyLanguageView(language);
         document.documentElement.lang = language;
         try {
             localStorage.setItem('vs-lang', language);
         } catch (error) {
             console.error('Could not save the selected language.', error);
         }
-        refreshLanguageLabels();
-        refreshOpenPanel();
     }
 
     function syncConsent() {
@@ -499,15 +504,13 @@
                 openPanel(true);
             });
         });
+        document.addEventListener('site:language', function (event) {
+            var next = (event && event.detail) ? event.detail : getLanguage();
+            syncPrivacyLanguageView(next);
+        });
         document.querySelectorAll('.lang-option').forEach(function (option) {
             option.addEventListener('click', function () {
-                if (document.querySelector('[data-privacy-language]')) {
-                    setPrivacyLanguage(getLanguage());
-                    return;
-                }
-                language = getLanguage();
-                refreshLanguageLabels();
-                refreshOpenPanel();
+                syncPrivacyLanguageView(getLanguage());
             });
         });
         refreshLanguageLabels();

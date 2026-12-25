@@ -304,10 +304,7 @@ html.consent-open {
     padding: 11px 22px;
     background: rgb(30, 122, 130);
     color: rgb(255, 255, 255);
-    border-width: medium;
-    border-style: none;
-    border-color: currentcolor;
-    border-image: none;
+    border: 0;
     border-radius: 50px;
     font: 800 0.9rem Nunito, sans-serif;
     cursor: pointer;
@@ -436,10 +433,7 @@ html.consent-open {
 }
 .dark-mode-toggle {
     background: rgba(255, 255, 255, 0.15);
-    border-width: medium;
-    border-style: none;
-    border-color: currentcolor;
-    border-image: none;
+    border: 0;
     color: rgb(255, 255, 255);
     width: 44px;
     min-width: 44px;
@@ -736,10 +730,7 @@ main {
     text-decoration: none;
     font-weight: 700;
     font-size: 1rem;
-    border-width: medium;
-    border-style: none;
-    border-color: currentcolor;
-    border-image: none;
+    border: 0;
     cursor: pointer;
     transition: background 0.2s, transform 0.15s;
     box-shadow: rgba(255, 143, 112, 0.4) 0px 3px 14px;
@@ -1852,10 +1843,7 @@ footer a:hover {
     color: var(--white);
     width: 44px;
     height: 44px;
-    border-width: medium;
-    border-style: none;
-    border-color: currentcolor;
-    border-image: none;
+    border: 0;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -1907,10 +1895,7 @@ footer .wa-link:hover {
 }
 .copy-email-btn {
     background: none;
-    border-width: medium;
-    border-style: none;
-    border-color: currentcolor;
-    border-image: none;
+    border: 0;
     cursor: pointer;
     color: var(--sea);
     font-size: 0.88rem;
@@ -2342,13 +2327,13 @@ figcaption {
     align-items: center;
     gap: 5px;
     font-size: 0.82rem;
-    color: var(--sea);
-    font-weight: 600;
+    color: var(--sea-deep);
+    font-weight: 700;
     text-decoration: none;
     margin-top: 10px;
 }
 .bch-map-link:hover {
-    color: var(--sea-deep);
+    color: var(--coral);
     text-decoration: underline;
 }
 .bch-map-btn {
@@ -4543,12 +4528,12 @@ body .booking-online .cta-button:hover {
     color: rgb(128, 72, 77);
 }
 [data-theme="dark"] .booking-online .cta-button {
-    background: rgb(66, 51, 51);
-    color: rgb(225, 167, 165);
+    background: rgb(75, 56, 57);
+    color: rgb(246, 213, 211);
 }
 [data-theme="dark"] .booking-online .cta-button:hover {
-    background: rgb(80, 59, 59);
-    color: rgb(239, 185, 183);
+    background: rgb(92, 66, 67);
+    color: rgb(255, 234, 232);
 }
 body .f-icon {
     min-width: 44px;

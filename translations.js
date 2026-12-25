@@ -1715,6 +1715,10 @@ Object.assign(LANG_DATA.en, {"contact.call": "Call", "contact.sms": "SMS", "cont
 Object.assign(LANG_DATA.hr, {"contact.call": "Nazovi", "contact.sms": "SMS", "contact.email": "E-mail", "contact.name": "Vaše ime", "contact.arrival.title": "Lokacija i dolazak", "contact.arrival.text": "Javite domaćinima očekivano vrijeme dolaska i unaprijed dogovorite dolazak izvan navedenog vremena.", "contact.enquiry.title": "Upit za boravak", "contact.enquiry.note": "Pripremite upit, zatim ga pregledajte i pošaljite u svojem programu za e-poštu.", "contact.confirm": "Domaćini potvrđuju dostupnost i konačnu cijenu.", "contact.arrival": "Datum dolaska", "contact.departure": "Datum odlaska", "contact.guests": "Broj gostiju", "contact.any": "Još nisam odlučio/la", "contact.message": "Pitanja ili posebni zahtjevi", "contact.prepare": "Pripremi upit", "contact.preview": "Pregledajte upit", "contact.open": "Otvori u programu za e-poštu", "contact.copy": "Kopiraj upit", "contact.ready": "Upit je pripremljen. Pregledajte ga pa otvorite program za e-poštu kako biste ga poslali.", "contact.copied": "Upit je kopiran.", "contact.copyfailed": "Kopiranje nije dostupno. Označite i kopirajte tekst upita u nastavku.", "contact.dateerror": "Datum odlaska mora biti nakon datuma dolaska.", "contact.guesterror": "Ovaj smještaj prima najviše {count} gostiju.", "contact.subject": "Vila Sanja: upit za boravak", "contact.unspecified": "Nije navedeno", "contact.nights.one": "1 noćenje", "contact.nights.many": "{count} noćenja", "contact.maxguests": "Do {count} gostiju", "stay.other": "Ostali smještaj"});
 Object.assign(LANG_DATA.de, {"contact.call": "Anrufen", "contact.sms": "SMS", "contact.email": "E-Mail", "contact.name": "Ihr Name", "contact.arrival.title": "Lage und Anreise", "contact.arrival.text": "Teilen Sie den Gastgebern Ihre voraussichtliche Ankunftszeit mit und vereinbaren Sie eine Anreise außerhalb der angegebenen Zeiten im Voraus.", "contact.enquiry.title": "Anfrage für Ihren Aufenthalt", "contact.enquiry.note": "Bereiten Sie Ihre Anfrage vor, prüfen Sie diese und versenden Sie sie anschließend mit Ihrem E-Mail-Programm.", "contact.confirm": "Die Gastgeber bestätigen die Verfügbarkeit und den endgültigen Preis.", "contact.arrival": "Anreisedatum", "contact.departure": "Abreisedatum", "contact.guests": "Anzahl der Gäste", "contact.any": "Noch nicht entschieden", "contact.message": "Fragen oder besondere Wünsche", "contact.prepare": "Anfrage vorbereiten", "contact.preview": "Anfrage prüfen", "contact.open": "Im E-Mail-Programm öffnen", "contact.copy": "Anfrage kopieren", "contact.ready": "Ihre Anfrage ist vorbereitet. Prüfen Sie diese und öffnen Sie Ihr E-Mail-Programm zum Versenden.", "contact.copied": "Anfrage kopiert.", "contact.copyfailed": "Kopieren ist nicht verfügbar. Markieren und kopieren Sie den Anfragetext unten.", "contact.dateerror": "Die Abreise muss nach der Anreise liegen.", "contact.guesterror": "Diese Unterkunft bietet Platz für höchstens {count} Gäste.", "contact.subject": "Vila Sanja: Aufenthaltsanfrage", "contact.unspecified": "Nicht angegeben", "contact.nights.one": "1 Nacht", "contact.nights.many": "{count} Nächte", "contact.maxguests": "Bis zu {count} Gäste", "stay.other": "Weitere Unterkünfte"});
 
+Object.assign(LANG_DATA.en, {"ui.dark": "Dark mode", "ui.light": "Light mode", "ui.switchDark": "Switch to dark mode", "ui.switchLight": "Switch to light mode", "ui.menuOpen": "Open menu", "ui.menuClose": "Close menu", "ui.backToTop": "Back to top", "ui.skip": "Skip to content", "ui.copyEmail": "Copy email address"});
+Object.assign(LANG_DATA.hr, {"ui.dark": "Tamni način", "ui.light": "Svijetli način", "ui.switchDark": "Prebaci na tamni način", "ui.switchLight": "Prebaci na svijetli način", "ui.menuOpen": "Otvori izbornik", "ui.menuClose": "Zatvori izbornik", "ui.backToTop": "Povratak na vrh", "ui.skip": "Preskoči na sadržaj", "ui.copyEmail": "Kopiraj e-adresu"});
+Object.assign(LANG_DATA.de, {"ui.dark": "Dunkelmodus", "ui.light": "Heller Modus", "ui.switchDark": "Zum Dunkelmodus wechseln", "ui.switchLight": "Zum hellen Modus wechseln", "ui.menuOpen": "Menü öffnen", "ui.menuClose": "Menü schließen", "ui.backToTop": "Nach oben", "ui.skip": "Zum Inhalt springen", "ui.copyEmail": "E-Mail-Adresse kopieren"});
+
 function applyLang(lang) {
   if (!LANG_DATA[lang]) lang = 'en';
   const T = LANG_DATA[lang];
@@ -1745,6 +1749,27 @@ function applyLang(lang) {
 
   try { localStorage.setItem('vs-lang', lang); } catch (e) {}
   document.documentElement.lang = lang;
+
+  /* Keep shared UI chrome labels and aria-labels localized */
+  const skip = document.querySelector('.skip-link');
+  if (skip && T['ui.skip']) skip.textContent = T['ui.skip'];
+  const btt = document.getElementById('back-to-top-btn');
+  if (btt && T['ui.backToTop']) btt.setAttribute('aria-label', T['ui.backToTop']);
+  document.querySelectorAll('.copy-email-btn').forEach(btn => {
+    if (T['ui.copyEmail']) {
+      btn.setAttribute('aria-label', T['ui.copyEmail']);
+      btn.setAttribute('title', T['ui.copyEmail']);
+    }
+  });
+  const dmBtn = document.getElementById('dark-mode-btn');
+  if (dmBtn) updateDarkIcon(dmBtn, document.documentElement.getAttribute('data-theme') || 'light');
+  const mToggle = document.querySelector('.menu-toggle');
+  const hNav = document.querySelector('header nav');
+  if (mToggle && hNav) {
+    const open = hNav.classList.contains('active');
+    mToggle.setAttribute('aria-label', open ? (T['ui.menuClose'] || 'Close menu') : (T['ui.menuOpen'] || 'Open menu'));
+  }
+
   document.dispatchEvent(new CustomEvent("site:language", {detail:lang}));
 }
 
@@ -1833,8 +1858,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     const syncMenuState = () => {
       const isOpen = nav.classList.contains('active');
+      const T = LANG_DATA[document.documentElement.lang] || LANG_DATA.en;
       menuToggle.setAttribute('aria-expanded', String(isOpen));
-      menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+      menuToggle.setAttribute('aria-label', isOpen ? (T['ui.menuClose'] || 'Close menu') : (T['ui.menuOpen'] || 'Open menu'));
       if (!isOpen) {
         document.querySelectorAll('nav .dropdown').forEach(item => {
           item.classList.remove('mob-open', 'lang-open');
@@ -2147,13 +2173,14 @@ document.addEventListener('DOMContentLoaded', function() {
 function updateDarkIcon(btn, theme) {
   const icon  = btn.querySelector('i');
   const label = btn.querySelector('.dm-label');
+  const T = LANG_DATA[document.documentElement.lang] || LANG_DATA.en;
   if (theme === 'dark') {
     if (icon)  icon.className = 'fa-solid fa-sun';
-    if (label) label.textContent = 'Light mode';
-    btn.setAttribute('aria-label', 'Switch to light mode');
+    if (label) label.textContent = T['ui.light'] || 'Light mode';
+    btn.setAttribute('aria-label', T['ui.switchLight'] || 'Switch to light mode');
   } else {
     if (icon)  icon.className = 'fa-solid fa-moon';
-    if (label) label.textContent = 'Dark mode';
-    btn.setAttribute('aria-label', 'Switch to dark mode');
+    if (label) label.textContent = T['ui.dark'] || 'Dark mode';
+    btn.setAttribute('aria-label', T['ui.switchDark'] || 'Switch to dark mode');
   }
 }
