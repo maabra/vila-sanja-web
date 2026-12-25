@@ -1786,7 +1786,8 @@ footer a:hover {
 }
 @media (max-width: 480px) {
     .header-logo .logo {
-        display: none;
+        display: block;
+        font-size: 1.15rem;
     }
     header {
         height: 60px;
@@ -1803,7 +1804,7 @@ footer a:hover {
 }
 .back-to-top {
     position: fixed;
-    bottom: 90px;
+    bottom: 100px;
     right: 34px;
     background: var(--sea);
     color: var(--white);
@@ -3783,7 +3784,7 @@ body .section-alt {
 body .card {
     overflow: visible;
 }
-body .card > img, body .about-img img, body .room-image img, body .zz-figure > img, body .gallery-main, body .section figure > img {
+body .card > img, body .card > .card-photo-link > img, body .about-img img, body .room-image img, body .zz-figure > img, body .gallery-main, body .section figure > img {
     box-shadow: var(--photo-shadow);
 }
 body .part-scene {
@@ -4118,7 +4119,8 @@ body .room-desc > p {
         display: block;
     }
 }
-body .accom-grid .card > img {
+body .accom-grid .card > img,
+body .accom-grid .card > .card-photo-link > img {
     width: 100%;
     height: auto;
     aspect-ratio: 4 / 3;
@@ -4838,4 +4840,182 @@ main a:not([class]):hover {
 body.page-about .section-alt > .inner > .cta-button {
     display: inline-flex;
     margin-left: max(0px, calc((100% - 920px) / 2));
+}
+
+/* Smooth anchor scrolling (honouring reduced motion) and sticky-header offset. */
+html {
+    scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+#about-section {
+    scroll-margin-top: 84px;
+}
+
+/* Clickable card photos */
+.card-photo-link {
+    display: block;
+    overflow: hidden;
+    border-radius: 2px;
+}
+.card-photo-link img {
+    transition: transform 0.35s ease;
+}
+.card-photo-link:hover img {
+    transform: scale(1.02);
+}
+
+/* Gallery & lightbox photo counter */
+.gallery-counter {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    background: rgba(23, 46, 37, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(4px);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    pointer-events: none;
+    z-index: 2;
+}
+.lb-counter {
+    bottom: 16px;
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.85rem;
+    padding: 5px 14px;
+}
+
+/* Enquiry live stay summary */
+.page-contact .enquiry-summary {
+    margin: -6px 0 18px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--sea-deep);
+    min-height: 1.4em;
+}
+
+/* Sibling accommodation links */
+.stay-siblings {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 24px;
+    margin-top: 36px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+}
+.stay-siblings-label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-lt);
+}
+.stay-siblings-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.stay-siblings-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--sea-deep);
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-decoration: none;
+    transition: background 0.2s, border-color 0.2s;
+}
+.stay-siblings-links a:hover {
+    background: var(--sea-light);
+    border-color: var(--sea);
+}
+
+/* Premantura guide breadcrumb + sibling switcher */
+.near-guide .section > .inner {
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.guide-top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    max-width: 920px;
+    margin: 0 auto 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+.guide-top-bar .section-nav-breadcrumb {
+    margin: 0;
+}
+.guide-subnav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.guide-subnav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--sea-deep);
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.guide-subnav a:hover {
+    background: var(--sea-light);
+    border-color: var(--sea);
+}
+.guide-subnav a.active {
+    background: var(--sea);
+    border-color: var(--sea);
+    color: #fff;
+}
+[data-theme="dark"] .guide-subnav a.active {
+    background: var(--sea);
+    color: #fff8ec;
+}
+
+/* Mobile menu backdrop scrim & scroll lock */
+html.nav-open {
+    overflow: hidden;
+}
+html.nav-open body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 28, 23, 0.48);
+    z-index: 999;
+    pointer-events: none;
+}
+html.nav-open .book-now {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Prevent mobile hero scroll hint from colliding with the floating Book Now pill */
+@media (max-width: 750px) {
+    .scroll-hint {
+        left: 20px;
+        transform: none;
+        bottom: 26px;
+    }
 }

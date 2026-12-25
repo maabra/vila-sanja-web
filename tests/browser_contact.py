@@ -53,6 +53,19 @@ class Contact(unittest.TestCase):
         self.assertEqual(self.page.locator('#enquiry-name').input_value(), 'Test Guest')
         self.assertEqual(self.site.provider_calls, [])
 
+    def test_unit_query_preselection_and_live_stay_summary(self):
+        self.site.go('contact.html?unit=dpl.hero#enquiry', consent=False)
+        self.page.evaluate('applyLang("en")')
+        self.assertEqual(self.page.locator('#enquiry-unit').input_value(), 'dpl.hero')
+        self.assertIn('Up to 6 guests', self.page.locator('.enquiry-summary').inner_text())
+        self.page.locator('#enquiry-arrival').fill('2027-07-01')
+        self.page.locator('#enquiry-departure').fill('2027-07-06')
+        self.assertIn('5 nights', self.page.locator('.enquiry-summary').inner_text())
+        self.assertEqual(self.page.locator('#enquiry-departure').get_attribute('min'), '2027-07-02')
+        self.page.evaluate('applyLang("de")')
+        self.assertIn('5 Nächte', self.page.locator('.enquiry-summary').inner_text())
+        self.assertIn('Bis zu 6 Gäste', self.page.locator('.enquiry-summary').inner_text())
+
     def test_direct_contacts_work_without_javascript(self):
         context = self.site.browser.new_context(java_script_enabled=False)
         context.route('**/*', self.site.route)
